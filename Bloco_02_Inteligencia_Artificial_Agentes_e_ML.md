@@ -1,1308 +1,1030 @@
-# PLANEJAMENTO ESTRATÉGICO PESSOAL E PROFISSIONAL — 2027
+<div align="center">
 
-Versão consolidada — 10/12/2026. Este arquivo substitui integralmente as versões anteriores dos blocos 01 e 02. Preservar as demais decisões e usar estas fontes atualizadas na criação do PDF mestre. Priorizar videoaulas gratuitas em português; documentação e livros apenas como consulta opcional (no Bloco 01, o livro de Al Sweigart permanece como referência). Não confundir acesso gratuito a aulas com execução gratuita de APIs. Links e disponibilidade em 2027 devem ser verificados; links de busca são identificados como tal.
+# 🤖 BLOCO 02 — IA, Agentes e Machine Learning
 
+**Planejamento Estratégico Pessoal e Profissional · 2027**
 
-## BLOCO 02 — INTELIGÊNCIA ARTIFICIAL, AGENTES E MACHINE LEARNING
+![Versão](https://img.shields.io/badge/vers%C3%A3o-3.0-8957e5?style=for-the-badge)
+![Consolidado](https://img.shields.io/badge/consolidado-10%2F12%2F2026-6e7681?style=for-the-badge)
+![Período](https://img.shields.io/badge/per%C3%ADodo-mar%20%E2%86%92%20dez-1f6feb?style=for-the-badge)
+![Foco](https://img.shields.io/badge/foco-75%25%20agentes%20%7C%2025%25%20ML-f0883e?style=for-the-badge)
 
-Versão 3.0 — videoaulas e cursos em português. Priorizar Hashtag, DIO, Curso em Vídeo e professores brasileiros no YouTube. Não exigir livros, repositórios ou artigos internacionais em inglês como materiais de estudo. Documentação oficial somente como consulta técnica. Priorizar acesso gratuito; confirmar acesso DIO e custos de APIs antes da execução.
+[⚡ Resumo](#-resumo-em-30-segundos) •
+[🗺️ Roadmap](#️-roadmap) •
+[🪜 Etapas 01–08](#-etapa-01--fundamentos-de-ia) •
+[📈 Trilha de ML](#-trilha-paralela--machine-learning) •
+[🧠 Hermes](#-hermes-agent--laboratório-contínuo) •
+[🗑️ Descartados](#️-descartado-opcional-ou-adiado) •
+[✅ Checklist](#-checklist-de-competências)
 
-### 1. Contexto e direcionamento profissional
+</div>
 
-Gabriel possui grande interesse em inteligência artificial, especialmente na construção de sistemas inteligentes utilizando modelos existentes.
-
-Sua principal curiosidade está relacionada ao funcionamento de ferramentas como Hermes Agent, Codex e outros sistemas agênticos.
-
-Seu interesse predominante não está no treinamento de modelos de linguagem do zero, mas na engenharia de software necessária para transformar modelos existentes em sistemas capazes de:
-
-- Utilizar ferramentas.
-- Executar tarefas.
-- Integrar serviços.
-- Armazenar e recuperar informações.
-- Gerenciar contexto.
-- Automatizar processos.
-- Tomar decisões controladas.
-- Interagir com sistemas externos.
-- Trabalhar com memória e persistência de estado.
-
-Seu objetivo profissional principal permanece atuar como engenheiro de software especializado em desenvolvimento back-end e arquitetura.
-
-Engenharia de inteligência artificial será uma competência complementar de aprofundamento técnico.
-
-Machine Learning e Deep Learning serão estudados para compreender os fundamentos dos modelos e preparar-se para o curso de Deep Learning previsto no SENAI em 2027.
-
-### 2. Distribuição estratégica dos estudos
-
-Utilizar como referência:
-
-- 75% — Engenharia de IA, agentes, automação e sistemas inteligentes.
-- 25% — Machine Learning e Deep Learning.
-
-Essa distribuição se refere exclusivamente ao tempo dedicado aos estudos de inteligência artificial.
-
-Não representa uma divisão de todo o tempo de estudos de Gabriel.
-
-A proporção poderá ser temporariamente alterada conforme a proximidade do curso de Deep Learning do SENAI.
-
-### 3. Objetivos da trilha
-
-- Compreender os fundamentos dos grandes modelos de linguagem.
-- Desenvolver aplicações utilizando modelos existentes.
-- Compreender a arquitetura de agentes de IA.
-- Desenvolver agentes simples sem depender inicialmente de frameworks.
-- Aprender engenharia de contexto.
-- Compreender agent harness.
-- Aprender tool calling e structured outputs.
-- Aprender MCP.
-- Aprender RAG.
-- Desenvolver automações utilizando n8n.
-- Compreender orquestração de agentes.
-- Conhecer LangGraph, CrewAI e LangChain.
-- Compreender memória, persistência e gerenciamento de estado.
-- Aprender segurança, permissões e supervisão humana.
-- Compreender avaliação e observabilidade de agentes.
-- Explorar modelos locais.
-- Aprimorar tecnicamente a utilização do Hermes Agent.
-- Desenvolver uma base prática de Machine Learning.
-- Preparar-se para o curso de Deep Learning do SENAI.
-- Manter-se atualizado sobre tecnologias relevantes de inteligência artificial.
-
-### 4. Organização temporal
-
-Utilizar os seguintes períodos como referências iniciais:
-
-- Janeiro: Python, automação e dados, conforme Bloco 01.
-- Fevereiro: desenvolvimento do bot de promoções, conforme Bloco 01.
-- Março: fundamentos de inteligência artificial e primeiros agentes.
-- Março e abril: construção de agentes e laboratório Mini Agent Harness.
-- Abril: engenharia de contexto, MCP e RAG.
-- Maio: automação inteligente com n8n.
-- Junho em diante: engenharia avançada de agentes e orquestração.
-- Antes do curso de Deep Learning do SENAI: preparação em Machine Learning.
-- Durante todo o ano: Hermes Agent e atualização tecnológica.
-
-Esses períodos são referências de organização, não prazos inflexíveis.
-
-Conciliar posteriormente esta trilha com a busca de estágio, estudos de Java, projetos profissionais, inglês e demais áreas do planejamento.
-
-Não comprometer os objetivos de janeiro e fevereiro para antecipar conteúdos secundários de inteligência artificial.
+> 📌 **Versão 3.0:** videoaulas e cursos em **português**. Prioridade: Hashtag, DIO, Curso em Vídeo e professores brasileiros no YouTube. **Não** exigir livros, repositórios ou artigos em inglês. Documentação oficial só como consulta técnica. Priorize acesso gratuito e confirme acesso à DIO e custos de APIs antes de executar.
 
 ---
 
-## 5. ETAPA 01 — FUNDAMENTOS DE INTELIGÊNCIA ARTIFICIAL
+## ⚡ Resumo em 30 segundos
 
-### Bootcamp 01 — DXC Technology: IA do Zero ao Primeiro Agente
+| | |
+|---|---|
+| 🎯 **Interesse central** | Construir **sistemas inteligentes com modelos que já existem** (como Hermes Agent e Codex), não treinar LLMs do zero |
+| 🧱 **Objetivo de carreira** | Continua sendo **engenheiro back-end / arquitetura**. IA é competência complementar de aprofundamento |
+| 🧠 **ML e Deep Learning** | Estudados para entender os fundamentos e chegar preparado ao **curso de Deep Learning do SENAI** em 2027 |
+| 🛠️ **Como** | Entender o mecanismo antes do framework: primeiro um agente simples (Mini Agent Harness), depois MCP, RAG, n8n e orquestração |
+| 🚫 **Não fazer** | Antecipar conteúdo secundário de IA e prejudicar janeiro, fevereiro ou a busca de estágio |
 
-Plataforma: DIO.
+### ⚖️ Distribuição do tempo (só o tempo dedicado a IA)
 
-Link:
-https://www.dio.me/bootcamp/dxc-ia-do-zero-ao-primeiro-agente
+| 🛠️ Engenharia de IA, agentes e automação | 📈 Machine Learning e Deep Learning |
+|:-:|:-:|
+| **75%** | **25%** |
 
-Classificação: bootcamp principal de inteligência artificial.
+A proporção pode mudar temporariamente perto do início do curso de Deep Learning do SENAI. Não representa todo o tempo de estudo de Gabriel.
 
-**Conteúdos prioritários:**
+### 🔑 Legenda de status
 
-- [ ] Fundamentos de inteligência artificial.
-- [ ] Modelos de linguagem.
-- [ ] Inteligência artificial generativa.
-- [ ] Fundamentos de agentes autônomos.
-- [ ] Arquitetura de agentes.
-- [ ] Desenvolvimento de aplicações utilizando IA.
-
-**Conteúdos para revisão rápida:**
-
-- Introdução básica à inteligência artificial.
-- Engenharia de prompts introdutória.
-- Utilização básica de ferramentas generativas.
-- Fundamentos de Python já estudados.
-
-**Conteúdos que deverão ser reaproveitados:**
-
-O projeto de agente para automatizar um fluxo de trabalho em Python já está previsto no Bloco 01.
-
-Caso tenha sido concluído anteriormente, não exigir sua repetição.
-
-### Alternativa — Bradesco: Agentes de IA do Zero à Prática
-
-Link:
-https://www.dio.me/bootcamp/bradesco-agentes-de-ia-do-zero-a-pratica
-
-Utilizar somente caso o bootcamp DXC esteja indisponível ou não seja possível acessá-lo.
-
-Ignorar conteúdos redundantes de Python, programação básica, utilização introdutória de IA e ferramentas que não contribuam diretamente para os objetivos técnicos.
-
-### Curso complementar — A Era da IA
-
-Nome completo: A Era da IA: Machine Learning, LLMs, IA Generativa e Agentes.
-
-Link:
-https://www.dio.me/courses/era-da-ia-machine-learning-llms-ia-generativa-e-agentes
-
-Realizar o curso caso seu conteúdo ainda não tenha sido integralmente coberto pelo bootcamp.
-
-### Fundamentos técnicos obrigatórios
-
-- [ ] Tokens e tokenização.
-- [ ] Janela de contexto.
-- [ ] Embeddings.
-- [ ] Fundamentos da arquitetura Transformer.
-- [ ] Fundamentos do mecanismo de atenção.
-- [ ] Inferência.
-- [ ] Parâmetros de geração.
-- [ ] Modelos multimodais.
-- [ ] Modelos de raciocínio.
-- [ ] Limitações dos modelos.
-- [ ] Alucinações.
-- [ ] Fundamentos de quantização.
-- [ ] Diferenças entre prompting, RAG e fine-tuning.
-- [ ] Consumo de APIs de modelos de linguagem.
-
-Não exigir aprofundamento matemático avançado na arquitetura dos Transformers nesta etapa.
-
-### Resultado esperado
-
-Compreender tecnicamente o funcionamento geral dos modelos de linguagem e identificar suas capacidades, limitações e aplicações na engenharia de software.
+| Selo | Significado |
+|:-:|---|
+| 🟢 | Obrigatório / principal |
+| 🟡 | Parcial ou só lacunas |
+| 🔵 | Opcional / consulta |
+| ⏳ | Adiado |
+| 🔴 | Descartado |
 
 ---
 
-## 6. ETAPA 02 — ENGENHARIA DE AGENTES
+## 🎯 Objetivos da trilha
 
-### Material principal — Bootcamp DXC (continuação)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Estudar os módulos de agentes do bootcamp definido na etapa 01, sem repetir atividades. Reforçar fundamentos, ferramentas, ciclos de execução, ações, observações e avaliação com aulas em português e o laboratório Mini Agent Harness. Utilizar Codex como tutor em português para explicar mecanismos não cobertos nas aulas.
+**🧩 Entender**
+- Fundamentos de LLMs
+- Arquitetura de agentes e *agent harness*
+- Engenharia de contexto
+- Memória, persistência e estado
+- Segurança, permissões e supervisão humana
+- Avaliação e observabilidade de agentes
 
-### Fundamentos técnicos
+</td>
+<td width="50%" valign="top">
 
-- [ ] Tool calling.
-- [ ] Structured outputs.
-- [ ] Agent loops.
-- [ ] Registro e descoberta de ferramentas.
-- [ ] Validação de argumentos.
-- [ ] Execução controlada de ferramentas.
-- [ ] Gerenciamento de contexto.
-- [ ] Persistência de estado.
-- [ ] Gerenciamento de histórico.
-- [ ] Limites de execução.
-- [ ] Tratamento de erros.
-- [ ] Logs.
-- [ ] Controle de custos e consumo de tokens.
-- [ ] Permissões.
-- [ ] Supervisão humana.
+**🔨 Construir**
+- Aplicações com modelos existentes
+- Agentes simples **sem framework**
+- Tool calling e structured outputs
+- MCP e RAG
+- Automações com n8n
+- Orquestração (LangGraph, CrewAI, LangChain)
+- Base prática de Machine Learning
 
-Priorizar a compreensão desses mecanismos antes da utilização de frameworks avançados.
+</td>
+</tr>
+</table>
 
----
-
-## 7. LABORATÓRIO EDUCACIONAL — MINI AGENT HARNESS
-
-### Objetivo
-
-Desenvolver um agente simples em Python, utilizando uma API de modelo de linguagem, para compreender os principais mecanismos presentes em sistemas agênticos.
-
-O laboratório será inspirado conceitualmente em ferramentas como Hermes Agent.
-
-Não possui como objetivo criar um concorrente do Hermes, desenvolver um produto comercial ou construir um assistente pessoal completo.
-
-### Classificação
-
-Laboratório educacional com escopo limitado.
-
-Dedicação inicial sugerida: aproximadamente 8 a 15 horas de prática, podendo variar conforme dificuldades encontradas.
-
-Não estabelecer manutenção contínua ou evolução obrigatória durante todo o ano.
-
-### Stack sugerida
-
-- Python.
-- SDK ou API de um modelo de linguagem.
-- JSON.
-- Logging.
-- Pytest.
-- Variáveis de ambiente.
-- Git e GitHub.
-
-SQLite poderá ser utilizado caso exista necessidade de persistência.
-
-### Etapas de implementação
-
-- [ ] Criar uma interface simples de terminal.
-- [ ] Conectar uma API de modelo de linguagem.
-- [ ] Enviar mensagens ao modelo.
-- [ ] Implementar o gerenciamento de histórico.
-- [ ] Definir ferramentas disponíveis.
-- [ ] Implementar tool calling.
-- [ ] Criar duas ou três ferramentas simples.
-- [ ] Validar os argumentos das ferramentas.
-- [ ] Executar as ferramentas autorizadas.
-- [ ] Retornar os resultados ao modelo.
-- [ ] Implementar um loop de execução.
-- [ ] Limitar o número máximo de iterações.
-- [ ] Implementar tratamento de erros.
-- [ ] Implementar logs de execução.
-- [ ] Implementar permissões básicas desde a primeira execução de ferramentas.
-- [ ] Testar o funcionamento do agente.
-- [ ] Documentar sua arquitetura.
-
-### Exemplos de ferramentas
-
-- Calculadora.
-- Leitura de arquivos de um diretório autorizado.
-- Consulta a informações locais.
-- Consulta a uma API pública.
-- Consulta somente de leitura a um banco de dados de testes.
-
-Não conceder acesso irrestrito ao computador, terminal, arquivos pessoais ou credenciais.
-
-### Arquitetura conceitual
-
-Interface de terminal → gerenciamento de contexto → modelo de linguagem → solicitação de ferramenta → validação e autorização → execução → retorno do resultado → nova decisão do modelo ou resposta final.
-
-### Critérios de conclusão
-
-O laboratório estará concluído quando Gabriel conseguir:
-
-1. Explicar a diferença entre um modelo de linguagem e um agente.
-2. Explicar o funcionamento do tool calling.
-3. Compreender o loop de execução.
-4. Explicar como ferramentas são disponibilizadas ao modelo.
-5. Modificar ou adicionar uma ferramenta.
-6. Identificar falhas de execução.
-7. Compreender os mecanismos básicos de segurança.
-8. Explicar a arquitetura desenvolvida sem depender da IA.
-
-### Fora do escopo
-
-- Interface gráfica.
-- Aplicativo comercial.
-- Autenticação multiusuário.
-- Infraestrutura distribuída.
-- Manutenção contínua.
-- Sistemas multiagentes complexos.
-- Reprodução completa do Hermes Agent.
-- Evolução obrigatória do projeto durante 2027.
-
-Após atingir os objetivos educacionais, considerar o projeto concluído.
-
-RAG, MCP e orquestração poderão ser estudados em laboratórios independentes.
+Também: explorar **modelos locais**, aprimorar o uso do **Hermes Agent**, preparar-se para o **Deep Learning do SENAI** e manter-se atualizado.
 
 ---
 
-## 8. ETAPA 03 — FRAMEWORKS DE AGENTES
+## 🗺️ Roadmap
 
-### Formação CrewAI Fundamentals
+```mermaid
+gantt
+    title Bloco 02 ao longo de 2027
+    dateFormat  YYYY-MM-DD
+    axisFormat  %b
+    section Agentes e IA
+    Etapa 01 - Fundamentos de IA          :a1, 2027-03-01, 20d
+    Etapa 02 - Engenharia de agentes      :a2, 2027-03-15, 30d
+    Mini Agent Harness                    :a3, 2027-03-20, 30d
+    Etapa 03 - Frameworks (CrewAI)        :a4, 2027-04-05, 20d
+    Etapa 04 - Engenharia de contexto     :a5, 2027-04-10, 20d
+    Etapa 05 - MCP                        :a6, 2027-04-20, 15d
+    Etapa 06 - RAG                        :a7, 2027-04-25, 20d
+    Etapa 07 - n8n                        :a8, 2027-05-01, 30d
+    Etapa 08 - Orquestração avançada      :a9, 2027-06-01, 90d
+    section Machine Learning
+    Preparação ML (antes do SENAI)        :crit, m1, 2027-07-01, 90d
+    Projeto aplicado de ML                :m2, 2027-08-15, 60d
+    section Contínuo
+    Hermes Agent e radar de IA            :h1, 2027-03-01, 300d
+```
 
-Plataforma: DIO.
+> ⚠️ Estes períodos são **referências**, não prazos inflexíveis. Janeiro (Python) e fevereiro (bot) **não** devem ser comprometidos.
 
-Link:
-https://www.dio.me/curso-crewai-do-zero
-
-Classificação: formação parcialmente obrigatória.
-
-**Conteúdos prioritários:**
-
-- [ ] Criação de agentes.
-- [ ] Configuração de papéis e objetivos.
-- [ ] Definição de tarefas.
-- [ ] Integração de ferramentas.
-- [ ] Delegação de tarefas.
-- [ ] Comunicação entre agentes.
-- [ ] Organização de workflows.
-- [ ] Execução coordenada.
-
-Não buscar especialização profunda em CrewAI.
-
-Utilizar o framework para compreender como as abstrações simplificam mecanismos estudados anteriormente no laboratório Mini Agent Harness.
-
-### Projeto DIO — Agente de IA para consultas SQL
-
-Link:
-https://www.dio.me/projects/agente-de-ia-para-consultas-sql
-
-**Etapas:**
-
-- [ ] Compreender os requisitos do projeto.
-- [ ] Compreender a integração entre LLM e banco de dados.
-- [ ] Analisar a geração de consultas SQL.
-- [ ] Executar o projeto.
-- [ ] Validar os resultados das consultas.
-- [ ] Identificar possíveis consultas incorretas.
-- [ ] Implementar ou verificar restrições de acesso.
-- [ ] Utilizar credenciais com permissões somente de leitura.
-- [ ] Documentar os conhecimentos adquiridos.
-
-Utilizar inicialmente bancos de dados de testes, públicos ou sintéticos.
-
-Não permitir alterações autônomas em bancos de dados financeiros ou comerciais.
-
-Este projeto poderá servir como base para uma futura evolução do sistema de análise de dados da revenda.
+| Período | Foco |
+|---|---|
+| Janeiro | Python, automação e dados (Bloco 01) |
+| Fevereiro | Bot de promoções (Bloco 01) |
+| Março | Fundamentos de IA e primeiros agentes |
+| Março–abril | Construção de agentes + Mini Agent Harness |
+| Abril | Engenharia de contexto, MCP e RAG |
+| Maio | Automação inteligente com n8n |
+| Junho em diante | Engenharia avançada e orquestração |
+| Antes do Deep Learning do SENAI | Preparação em Machine Learning |
+| O ano todo | Hermes Agent e atualização tecnológica |
 
 ---
 
-## 9. ETAPA 04 — ENGENHARIA DE CONTEXTO
+## 🪜 Etapa 01 — Fundamentos de IA
 
-### Materiais em português — YouTube
+| Status | Material | Observação |
+|:-:|---|---|
+| 🟢 | **Bootcamp DXC Technology: IA do Zero ao Primeiro Agente** (DIO)<br>🔗 [dio.me/bootcamp/dxc-ia-do-zero-ao-primeiro-agente](https://www.dio.me/bootcamp/dxc-ia-do-zero-ao-primeiro-agente) | Bootcamp principal de IA |
+| 🔵 | **Alternativa:** Bradesco, Agentes de IA do Zero à Prática<br>🔗 [dio.me/bootcamp/bradesco-agentes-de-ia-do-zero-a-pratica](https://www.dio.me/bootcamp/bradesco-agentes-de-ia-do-zero-a-pratica) | Só se o DXC estiver indisponível. Ignorar conteúdo redundante |
+| 🟡 | **A Era da IA: Machine Learning, LLMs, IA Generativa e Agentes** (DIO)<br>🔗 [dio.me/courses/era-da-ia-...](https://www.dio.me/courses/era-da-ia-machine-learning-llms-ia-generativa-e-agentes) | Só se o bootcamp não cobrir tudo |
 
-- Engenharia de contexto: https://www.youtube.com/results?search_query=Rafael+Quintanilha+Context+Engineering (busca direcionada; selecionar aula relevante, link direto pendente).
-- Harness e Loop Engineering: https://www.youtube.com/watch?v=SZTwdyUmmjs (confirmar título, autoria e disponibilidade antes de usar).
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Classificação: aulas pontuais e prática assistida pelo Codex. Não foi selecionada uma formação completa gratuita em português sobre harness. Não substituir por leituras obrigatórias em inglês.
+**🔥 Prioritário no bootcamp**
+- [ ] Fundamentos de IA
+- [ ] Modelos de linguagem
+- [ ] IA generativa
+- [ ] Fundamentos de agentes autônomos
+- [ ] Arquitetura de agentes
+- [ ] Aplicações usando IA
 
-### Conteúdos prioritários
+</td>
+<td width="50%" valign="top">
 
-- [ ] Gerenciamento de instruções.
-- [ ] Organização de informações fornecidas ao modelo.
-- [ ] Histórico de conversas.
-- [ ] Gerenciamento da janela de contexto.
-- [ ] Seleção de informações relevantes.
-- [ ] Compressão e sumarização de contexto.
-- [ ] Memória de curto prazo.
-- [ ] Memória persistente.
-- [ ] Recuperação de informações.
-- [ ] Gerenciamento do estado da tarefa.
-- [ ] Fornecimento de informações provenientes de ferramentas.
-- [ ] Avaliação da qualidade do contexto.
-- [ ] Identificação de informações desatualizadas ou contraditórias.
+**⚡ Revisão rápida**
+- Introdução básica à IA
+- Prompt engineering introdutório
+- Uso básico de ferramentas generativas
+- Python já estudado
 
-### Aplicação prática
+> ♻️ O projeto de agente em Python já está no Bloco 01. Se foi concluído, **não repetir**.
 
-Utilizar o Hermes Agent como ambiente de experimentação para investigar:
+</td>
+</tr>
+</table>
 
-- Como instruções são disponibilizadas ao modelo.
-- Como informações são armazenadas.
-- Como memórias são recuperadas.
-- Como históricos extensos são tratados.
-- Como o contexto influencia a qualidade das respostas.
-- Como identificar problemas relacionados à recuperação de informações.
+### 🧠 Fundamentos técnicos obrigatórios
 
-Não atribuir automaticamente falhas do Hermes ao contexto sem investigar outras possíveis causas.
+- [ ] Tokens e tokenização
+- [ ] Janela de contexto
+- [ ] Embeddings
+- [ ] Arquitetura Transformer (fundamentos)
+- [ ] Mecanismo de atenção (fundamentos)
+- [ ] Inferência
+- [ ] Parâmetros de geração
+- [ ] Modelos multimodais
+- [ ] Modelos de raciocínio
+- [ ] Limitações dos modelos
+- [ ] Alucinações
+- [ ] Quantização (fundamentos)
+- [ ] Prompting × RAG × fine-tuning
+- [ ] Consumo de APIs de LLMs
 
----
-
-## 10. ETAPA 05 — MODEL CONTEXT PROTOCOL (MCP)
-
-### Material principal — DIO e laboratório próprio
-
-Utilizar os conteúdos de MCP da Formação Avançada em Orquestração de Agentes (https://www.dio.me/formacao-avancada-em-orquestracao-de-agentes-de-ia) de forma pontual, antecipando somente o necessário para o laboratório. Não repetir esses conteúdos mais tarde. Complementar com explicações do Codex em português e videoaulas brasileiras quando necessário.
-
-Documentação oficial apenas para consulta de implementação: https://modelcontextprotocol.io/
-
-### Conteúdos prioritários
-
-- [ ] Objetivo do protocolo MCP.
-- [ ] Arquitetura de hosts, clientes e servidores.
-- [ ] Tools.
-- [ ] Resources.
-- [ ] Prompts.
-- [ ] Comunicação entre componentes.
-- [ ] Configuração de servidores MCP.
-- [ ] Integração com aplicações existentes.
-- [ ] Desenvolvimento de um servidor MCP simples.
-- [ ] Autenticação.
-- [ ] Permissões.
-- [ ] Segurança.
-- [ ] Tratamento de falhas.
-
-### Laboratório prático — Servidor MCP
-
-Desenvolver um pequeno servidor MCP que disponibilize informações ou operações simples a um cliente compatível.
-
-Possíveis aplicações:
-
-- Consulta de informações locais.
-- Consulta de dados de teste.
-- Recuperação de documentação.
-- Integração com uma API autorizada.
-
-**Etapas:**
-
-- [ ] Configurar o ambiente.
-- [ ] Implementar o servidor.
-- [ ] Disponibilizar uma ferramenta.
-- [ ] Conectar um cliente compatível.
-- [ ] Executar chamadas de teste.
-- [ ] Validar argumentos e resultados.
-- [ ] Definir permissões.
-- [ ] Documentar a integração.
-
-Quando compatível, experimentar o servidor com o Hermes Agent.
-
-Não exigir que o servidor MCP seja integrado ao Mini Agent Harness já concluído.
+> 🏁 **Resultado:** entender tecnicamente como os LLMs funcionam e identificar capacidades, limitações e aplicações na engenharia de software. **Sem** matemática avançada de Transformers nesta etapa.
 
 ---
 
-## 11. ETAPA 06 — RETRIEVAL AUGMENTED GENERATION (RAG)
+## 🪜 Etapa 02 — Engenharia de Agentes
 
-### Material principal — Aula Completaça de Agentes RAG
+Continuação dos módulos de agentes do **Bootcamp DXC**, sem repetir atividades. Reforçar fundamentos, ferramentas, ciclos de execução, ações, observações e avaliação com aulas em português e o laboratório Mini Agent Harness. Use o **Codex como tutor em português** para o que as aulas não explicarem.
 
-Hashtag Programação, YouTube: https://www.youtube.com/watch?v=XqG3RN6VzDw
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Confirmar o vídeo antes de iniciar. Se indisponível, buscar no canal Hashtag Programação a aula de agentes RAG ou o projeto de agente de IA completo com Python e LangChain. Escolher uma aula, não exigir ambas.
+- [ ] Tool calling
+- [ ] Structured outputs
+- [ ] Agent loops
+- [ ] Registro e descoberta de ferramentas
+- [ ] Validação de argumentos
+- [ ] Execução controlada de ferramentas
+- [ ] Gerenciamento de contexto
 
-### Complemento — Otimizando com Retrieval Augmented Generation (DIO)
+</td>
+<td width="50%" valign="top">
 
-https://www.dio.me/courses/otimizar-atraves-retrieval-augmented-generation-rag
+- [ ] Persistência de estado
+- [ ] Gerenciamento de histórico
+- [ ] Limites de execução
+- [ ] Tratamento de erros e logs
+- [ ] Controle de custos e tokens
+- [ ] Permissões
+- [ ] Supervisão humana
 
-Realizar somente para preencher lacunas da aula principal.
+</td>
+</tr>
+</table>
 
-### Conteúdos prioritários
-
-- [ ] Fundamentos de RAG.
-- [ ] Embeddings.
-- [ ] Representações vetoriais.
-- [ ] Similaridade entre vetores.
-- [ ] Chunking.
-- [ ] Indexação de documentos.
-- [ ] Busca semântica.
-- [ ] Recuperação de informações.
-- [ ] Bancos e índices vetoriais.
-- [ ] Contextualização das respostas.
-- [ ] Citações e rastreabilidade das fontes.
-- [ ] Avaliação da recuperação de informações.
-- [ ] Avaliação das respostas geradas.
-- [ ] Proteção contra instruções maliciosas em documentos recuperados.
-
-### Laboratório prático — Assistente de documentos
-
-Reaproveitar o projeto da aula de RAG da Hashtag, adaptando-o para responder perguntas sobre documentos próprios previamente selecionados. Não exigir outro projeto independente.
-
-Possíveis fontes:
-
-- Documentações técnicas próprias.
-- Anotações de estudos.
-- Documentação de projetos.
-- Documentos públicos.
-- Arquivos comerciais autorizados.
-
-**Etapas:**
-
-- [ ] Selecionar documentos.
-- [ ] Extrair e organizar conteúdos.
-- [ ] Dividir documentos em trechos.
-- [ ] Gerar embeddings.
-- [ ] Indexar informações.
-- [ ] Implementar recuperação.
-- [ ] Fornecer contexto ao modelo.
-- [ ] Gerar respostas fundamentadas.
-- [ ] Apresentar referências das fontes.
-- [ ] Testar perguntas respondíveis e não respondíveis.
-- [ ] Avaliar resultados.
-
-O laboratório será considerado concluído quando Gabriel compreender o pipeline de recuperação e conseguir identificar problemas relacionados à qualidade das respostas.
-
-Não exigir a construção de um produto completo.
+> 💡 Priorize entender esses mecanismos **antes** de usar frameworks avançados.
 
 ---
 
-## 12. ETAPA 07 — AUTOMAÇÃO INTELIGENTE COM N8N
+## 🧪 Laboratório — Mini Agent Harness
 
-### Curso principal — Curso Básico de Automações com n8n
+| | |
+|---|---|
+| 🎯 **Objetivo** | Criar um agente simples em Python com API de LLM para entender os mecanismos dos sistemas agênticos. Inspirado conceitualmente no Hermes Agent |
+| 🏷️ **Tipo** | Laboratório **educacional**, escopo limitado |
+| ⏱️ **Dedicação** | ~8 a 15 horas de prática (pode variar) |
+| 🚫 **Não é** | Concorrente do Hermes, produto comercial ou assistente pessoal completo. **Sem manutenção obrigatória** |
 
-Hashtag No Code & IA: https://www.youtube.com/watch?v=WjvrjXH0odA
+**Stack:** `Python` · `SDK/API de LLM` · `JSON` · `Logging` · `Pytest` · `Variáveis de ambiente` · `Git/GitHub` · `SQLite` *(só se precisar de persistência)*
 
-Confirmar vídeo e sequência no canal antes de iniciar.
+### 🔄 Arquitetura conceitual
 
-### Complemento — Curso Básico de Agentes de IA (Hashtag)
+```mermaid
+flowchart LR
+    A["💻 Interface de terminal"] --> B["📚 Gerenciamento de contexto"]
+    B --> C["🧠 Modelo de linguagem"]
+    C --> D{"Pediu uma ferramenta?"}
+    D -- "Sim" --> E["🛡️ Validação e autorização"]
+    E --> F["⚙️ Execução"]
+    F --> G["📤 Retorno do resultado"]
+    G --> B
+    D -- "Não" --> H["✅ Resposta final"]
+    style E fill:#f0883e,color:#fff
+    style H fill:#2da44e,color:#fff
+```
 
-https://www.hashtagtreinamentos.com/curso-basico-de-agentes-de-ia-no-code
+### 🧰 Etapas de implementação
 
-Catálogo gratuito alternativo: https://www.hashtagtreinamentos.com/hashtag-free
+- [ ] Interface simples de terminal
+- [ ] Conectar uma API de LLM
+- [ ] Enviar mensagens ao modelo
+- [ ] Gerenciar histórico
+- [ ] Definir ferramentas disponíveis
+- [ ] Implementar tool calling
+- [ ] Criar 2 ou 3 ferramentas simples
+- [ ] Validar argumentos das ferramentas
+- [ ] Executar as ferramentas autorizadas
+- [ ] Devolver resultados ao modelo
+- [ ] Implementar o loop de execução
+- [ ] **Limitar o número máximo de iterações**
+- [ ] Tratamento de erros e logs
+- [ ] Permissões básicas desde a primeira execução
+- [ ] Testar o agente
+- [ ] Documentar a arquitetura
 
-### Formação AI Automation com n8n — DIO
+**Exemplos de ferramentas:** calculadora · leitura de arquivos de um diretório autorizado · consulta a informações locais · consulta a uma API pública · consulta **somente leitura** a um banco de testes.
 
-https://www.dio.me/curso-ai-automation-com-n8n
+> 🔒 **Nunca** dar acesso irrestrito ao computador, terminal, arquivos pessoais ou credenciais.
 
-Classificação: somente para preencher lacunas. Consultar cursos de instalação, interface e workflows se necessário; não repetir aulas nem exigir a formação completa. Não comprar treinamento pago adicional.
+### 🏁 Critérios de conclusão
 
-### Conteúdos prioritários
+Gabriel consegue:
+1. Explicar a diferença entre **LLM** e **agente**
+2. Explicar como funciona o tool calling
+3. Entender o loop de execução
+4. Explicar como as ferramentas chegam ao modelo
+5. Modificar ou adicionar uma ferramenta
+6. Identificar falhas de execução
+7. Entender os mecanismos básicos de segurança
+8. Explicar a arquitetura **sem depender da IA**
 
-- [ ] Instalação e configuração.
-- [ ] Interface e funcionamento.
-- [ ] Nodes.
-- [ ] Triggers.
-- [ ] Workflows.
-- [ ] Integração com APIs.
-- [ ] Webhooks.
-- [ ] Agendamento.
-- [ ] Manipulação de dados.
-- [ ] Condições e decisões.
-- [ ] Tratamento de falhas.
-- [ ] Gerenciamento de credenciais.
-- [ ] Integração com modelos de IA.
-- [ ] Integração com aplicações externas.
-- [ ] Execução e monitoramento de workflows.
+<details>
+<summary><b>🚫 Fora do escopo (clique para ver)</b></summary>
 
-### Projeto da formação
+<br>
 
-Construindo seu primeiro workflow automatizado profissional com n8n.
+Interface gráfica · aplicativo comercial · autenticação multiusuário · infraestrutura distribuída · manutenção contínua · sistemas multiagentes complexos · reprodução completa do Hermes · evolução obrigatória durante 2027.
 
-Realizar um workflow profissional como aplicação dos conteúdos estudados. O projeto da DIO é opcional se a automação da revenda já demonstrar as mesmas competências.
+Ao atingir os objetivos educacionais, o projeto está **concluído**. RAG, MCP e orquestração são estudados em laboratórios independentes.
 
-### Aplicação prática sugerida — Automação da revenda
-
-Construir um workflow capaz de:
-
-1. Disparar uma rotina programada.
-2. Coletar dados comerciais.
-3. Executar uma análise ou chamar um serviço Python.
-4. Organizar os indicadores.
-5. Utilizar IA para interpretar informações quando necessário.
-6. Enviar um relatório através do Telegram ou outro canal.
-
-Priorizar cálculos determinísticos para indicadores financeiros.
-
-Não utilizar um modelo de linguagem como única fonte de cálculos de lucro, margem ou ROI.
-
-Não duplicar funcionalidades que já estejam funcionando adequadamente no Hermes.
-
-### Critério de aprendizagem
-
-Gabriel deverá conseguir identificar quando utilizar:
-
-- Scripts Python.
-- Workflows n8n.
-- Agentes de inteligência artificial.
-- Uma combinação dessas tecnologias.
-
----
-
-## 13. ETAPA 08 — ENGENHARIA AVANÇADA E ORQUESTRAÇÃO DE AGENTES
-
-### Formação Avançada em Orquestração de Agentes de IA
-
-Plataforma: DIO.
-
-Link:
-https://www.dio.me/formacao-avancada-em-orquestracao-de-agentes-de-ia
-
-Classificação: formação avançada prioritária.
-
-Pré-requisitos recomendados:
-
-- Fundamentos de LLMs.
-- Tool calling.
-- Agent loops.
-- Engenharia de contexto.
-- Integração de ferramentas.
-- Fundamentos de MCP.
-- Desenvolvimento de agentes simples.
-
-### Conhecimentos prioritários
-
-- [ ] LangGraph.
-- [ ] Fundamentos de LangChain.
-- [ ] Grafos de execução.
-- [ ] Gerenciamento de estado.
-- [ ] Persistência.
-- [ ] Orquestração de tarefas.
-- [ ] Sistemas multiagentes.
-- [ ] Roteamento de tarefas.
-- [ ] Supervisão humana.
-- [ ] Human-in-the-loop.
-- [ ] Observabilidade.
-- [ ] Avaliação de agentes.
-- [ ] Tratamento de falhas.
-- [ ] Segurança.
-- [ ] Controle de permissões.
-- [ ] Limitação de custos e execução.
-- [ ] Integração com ferramentas externas.
-
-Complementar lacunas com videoaulas em português e prática assistida pelo Codex. Consultar documentação oficial somente quando necessário para implementar.
-
-### Projeto final
-
-Realizar o projeto final disponível na formação de orquestração.
-
-Priorizar uma aplicação que resolva um problema real ou demonstre claramente uma competência técnica.
-
-Não utilizar múltiplos agentes quando um único agente ou workflow determinístico for suficiente.
-
-Não estabelecer obrigação de transformar o Mini Agent Harness em uma plataforma avançada.
-
-### Materiais de consulta
-
-Documentação LangChain e LangGraph:
-https://docs.langchain.com/
-
-Documentação CrewAI:
-https://docs.crewai.com/
+</details>
 
 ---
 
-## 14. TRILHA PARALELA — MACHINE LEARNING
+## 🪜 Etapa 03 — Frameworks de Agentes
 
-### Objetivo
+### 🟡 Formação CrewAI Fundamentals · *DIO*
+🔗 [dio.me/curso-crewai-do-zero](https://www.dio.me/curso-crewai-do-zero) · **Parcialmente obrigatória**
 
-Desenvolver uma base prática e conceitual de Machine Learning para compreender o treinamento e avaliação de modelos e preparar-se para Deep Learning no SENAI.
+- [ ] Criação de agentes
+- [ ] Papéis e objetivos
+- [ ] Definição de tarefas
+- [ ] Integração de ferramentas
+- [ ] Delegação de tarefas
+- [ ] Comunicação entre agentes
+- [ ] Organização de workflows
+- [ ] Execução coordenada
 
-Não direcionar esta trilha para especialização avançada em ciência de dados ou treinamento de grandes modelos de linguagem.
+> Sem especialização profunda em CrewAI. Use o framework para ver **como as abstrações simplificam** o que você aprendeu no Mini Agent Harness.
 
-### Formação Machine Learning Specialist
+### 🟢 Projeto DIO — Agente de IA para consultas SQL
+🔗 [dio.me/projects/agente-de-ia-para-consultas-sql](https://www.dio.me/projects/agente-de-ia-para-consultas-sql)
 
-Plataforma: DIO.
+- [ ] Entender os requisitos
+- [ ] Entender a integração LLM + banco de dados
+- [ ] Analisar a geração de consultas SQL
+- [ ] Executar o projeto
+- [ ] Validar os resultados
+- [ ] Identificar consultas incorretas
+- [ ] Implementar ou verificar restrições de acesso
+- [ ] Usar credenciais **somente leitura**
+- [ ] Documentar o aprendizado
 
-Link:
-https://www.dio.me/curso-machine-learning
-
-**Módulos prioritários:**
-
-- [ ] Módulo 1 — Introdução ao Machine Learning.
-- [ ] Módulo 2 — Programação para Machine Learning.
-- [ ] Módulo 3 — Algoritmos de Treinamento.
-- [ ] Módulo 4 — Teoria do Aprendizado Estatístico.
-
-**Módulos adiados:**
-
-- Módulo 5 — Fundamentos e Práticas de Deep Learning.
-- Módulo 6 — Frameworks de Deep Learning.
-- Módulo 7 — Processamento de Imagens.
-- Módulo 8 — Visão Computacional.
-
-Reavaliar esses módulos após conhecer a ementa do curso do SENAI.
-
-### Cursos individuais
-
-Introdução ao Machine Learning:
-https://www.dio.me/courses/introducao-ao-machine-learning
-
-Treinamento Supervisionado para Machine Learning:
-https://www.dio.me/courses/treinamento-supervisionado-para-ml
-
-Treinamento Não Supervisionado em Machine Learning:
-https://www.dio.me/courses/treinamento-nao-supervisionado-em-ml
-
-Modelos de Machine Learning: Métricas de Avaliação de Desempenho:
-https://www.dio.me/courses/modelos-de-ml-metricas-de-avaliacao-de-desempenho
-
-Realizar esses conteúdos dentro da formação quando disponíveis.
-
-Utilizar as versões individuais somente quando necessário.
-
-### Material complementar — Didática Tech
-
-Introdução a Machine Learning: https://didatica.tech/curso-introducao-a-machine-learning/
-
-Redes Neurais e Deep Learning (playlists): https://www.youtube.com/@Did%C3%A1ticaTech/playlists
-
-Utilizar videoaulas em português para reforçar matemática, estatística, algoritmos e fundamentos de redes neurais. Não repetir conteúdos já assimilados na DIO. A formação Machine Learning Specialist (módulos 1 a 4) permanece a fonte principal.
-
-### Material complementar — Curso de ML do SENAI
-
-Link:
-https://drive.google.com/drive/folders/1fN7SyneH080H-HUmEIdQiHlF6mWsu7Kf?usp=sharing
-
-Status: aguardando autorização de acesso.
-
-Após receber autorização:
-
-- [ ] Analisar o material.
-- [ ] Identificar a ementa.
-- [ ] Comparar com a formação da DIO.
-- [ ] Eliminar redundâncias.
-- [ ] Selecionar conteúdos complementares.
-- [ ] Atualizar o planejamento.
-
-Não presumir o conteúdo do curso antes de obter acesso.
+> 🔒 Use bancos de **teste, públicos ou sintéticos**. **Nunca** permitir alterações autônomas em bancos financeiros ou comerciais. Pode virar base de uma evolução futura da análise da revenda.
 
 ---
 
-## 15. MATEMÁTICA E ESTATÍSTICA APLICADAS
+## 🪜 Etapa 04 — Engenharia de Contexto
 
-Estudar os conceitos matemáticos conforme sua aplicação em Machine Learning.
+**Materiais em português (YouTube):**
+- 🔎 [Context Engineering: busca direcionada](https://www.youtube.com/results?search_query=Rafael+Quintanilha+Context+Engineering) *(escolher aula relevante, link direto pendente)*
+- 📺 [Harness e Loop Engineering](https://www.youtube.com/watch?v=SZTwdyUmmjs) *(confirmar título, autoria e disponibilidade)*
 
-### Estatística e probabilidade
+Aulas pontuais + prática assistida pelo Codex. Não há formação gratuita completa em português sobre harness. Não substituir por leitura obrigatória em inglês.
 
-- [ ] Média.
-- [ ] Mediana.
-- [ ] Moda.
-- [ ] Variância.
-- [ ] Desvio padrão.
-- [ ] Probabilidade.
-- [ ] Distribuições estatísticas.
-- [ ] Correlação.
-- [ ] Covariância.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### Álgebra linear
+- [ ] Gerenciamento de instruções
+- [ ] Organização das informações dadas ao modelo
+- [ ] Histórico de conversas
+- [ ] Janela de contexto
+- [ ] Seleção de informações relevantes
+- [ ] Compressão e sumarização
+- [ ] Memória de curto prazo
 
-- [ ] Vetores.
-- [ ] Matrizes.
-- [ ] Operações matriciais.
-- [ ] Produto escalar.
-- [ ] Representações multidimensionais.
+</td>
+<td width="50%" valign="top">
 
-### Cálculo aplicado
+- [ ] Memória persistente
+- [ ] Recuperação de informações
+- [ ] Estado da tarefa
+- [ ] Informações vindas de ferramentas
+- [ ] Qualidade do contexto
+- [ ] Detectar informação desatualizada ou contraditória
 
-- [ ] Funções matemáticas.
-- [ ] Derivadas.
-- [ ] Gradientes.
-- [ ] Gradiente descendente.
-- [ ] Minimização de funções de perda.
+</td>
+</tr>
+</table>
 
-Não exigir matemática universitária avançada antes de iniciar a prática de Machine Learning.
+**🔬 Prática com o Hermes Agent:** investigar como as instruções chegam ao modelo, como a informação é armazenada, como as memórias são recuperadas, como históricos longos são tratados e como o contexto afeta a qualidade das respostas.
 
----
-
-## 16. ALGORITMOS E TREINAMENTO DE MODELOS
-
-### Prioridade muito alta
-
-- [ ] Regressão linear.
-- [ ] Regressão logística.
-
-### Prioridade alta
-
-- [ ] Árvores de decisão.
-- [ ] Random Forest.
-- [ ] K-Means.
-
-### Prioridade intermediária
-
-- [ ] K-Nearest Neighbors.
-- [ ] Naive Bayes.
-- [ ] Isolation Forest.
-
-### Conhecimento introdutório
-
-- [ ] Support Vector Machines.
-- [ ] Principal Component Analysis.
-
-### Competências práticas
-
-- [ ] Compreender aprendizado supervisionado.
-- [ ] Compreender aprendizado não supervisionado.
-- [ ] Identificar problemas de regressão.
-- [ ] Identificar problemas de classificação.
-- [ ] Identificar problemas de clustering.
-- [ ] Preparar conjuntos de dados.
-- [ ] Selecionar características.
-- [ ] Tratar dados ausentes.
-- [ ] Compreender normalização e padronização.
-- [ ] Treinar modelos com scikit-learn.
-- [ ] Realizar previsões.
-- [ ] Comparar algoritmos.
-- [ ] Identificar limitações dos modelos.
-
-Não exigir a implementação matemática de todos os algoritmos do zero.
-
-Priorizar a compreensão, seleção, implementação prática e avaliação.
+> ⚠️ Não atribua automaticamente falhas do Hermes ao contexto sem investigar outras causas.
 
 ---
 
-## 17. AVALIAÇÃO DE MODELOS
+## 🪜 Etapa 05 — Model Context Protocol (MCP)
 
-Considerar avaliação uma competência central da formação em Machine Learning.
+| | |
+|---|---|
+| 🟢 **Material principal** | Conteúdos de MCP da [Formação Avançada em Orquestração de Agentes](https://www.dio.me/formacao-avancada-em-orquestracao-de-agentes-de-ia) (DIO), usados **pontualmente**. Não repetir depois |
+| 🔵 **Consulta** | [modelcontextprotocol.io](https://modelcontextprotocol.io/) |
+| 🤝 **Apoio** | Codex em português + videoaulas brasileiras |
 
-- [ ] Separação entre treinamento, validação e teste.
-- [ ] Validação cruzada.
-- [ ] Overfitting.
-- [ ] Underfitting.
-- [ ] Vazamento de dados.
-- [ ] Baselines.
-- [ ] Matriz de confusão.
-- [ ] Accuracy.
-- [ ] Precision.
-- [ ] Recall.
-- [ ] F1-score.
-- [ ] MAE.
-- [ ] RMSE.
-- [ ] R².
-- [ ] Seleção de métricas adequadas.
-- [ ] Interpretação dos resultados.
-- [ ] Identificação de modelos estatisticamente inadequados.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Gabriel deverá compreender por que métricas elevadas não garantem que um modelo seja confiável ou útil.
+- [ ] Objetivo do protocolo
+- [ ] Hosts, clientes e servidores
+- [ ] Tools
+- [ ] Resources
+- [ ] Prompts
+- [ ] Comunicação entre componentes
 
----
+</td>
+<td width="50%" valign="top">
 
-## 18. PROJETO APLICADO DE MACHINE LEARNING
+- [ ] Configuração de servidores MCP
+- [ ] Integração com aplicações existentes
+- [ ] Servidor MCP simples
+- [ ] Autenticação e permissões
+- [ ] Segurança
+- [ ] Tratamento de falhas
 
-### Evolução do monitor de produção industrial
+</td>
+</tr>
+</table>
 
-Reaproveitar o projeto industrial previsto no Bloco 01.
+### 🧪 Laboratório — Servidor MCP
 
-Possíveis evoluções:
+Servidor pequeno que expõe informações ou operações simples (consulta local, dados de teste, documentação, API autorizada).
 
-- Detecção de anomalias.
-- Previsão de atrasos.
-- Classificação de riscos operacionais.
-- Identificação de padrões.
-- Análise preditiva de indicadores.
+- [ ] Configurar o ambiente
+- [ ] Implementar o servidor
+- [ ] Disponibilizar uma ferramenta
+- [ ] Conectar um cliente compatível
+- [ ] Executar chamadas de teste
+- [ ] Validar argumentos e resultados
+- [ ] Definir permissões
+- [ ] Documentar a integração
 
-Selecionar inicialmente uma única aplicação de ML.
-
-### Etapas
-
-- [ ] Definir o problema.
-- [ ] Selecionar uma base pública ou sintética.
-- [ ] Preparar os dados.
-- [ ] Definir uma métrica de avaliação.
-- [ ] Construir um modelo de referência.
-- [ ] Treinar um modelo adequado.
-- [ ] Avaliar os resultados.
-- [ ] Comparar com o modelo de referência.
-- [ ] Identificar limitações.
-- [ ] Documentar a solução.
-
-Não utilizar informações industriais confidenciais.
-
-Não apresentar resultados simulados como resultados de uma empresa real.
-
-Caso o projeto industrial não esteja pronto antes do início do curso do SENAI, realizar um laboratório independente com dados públicos.
-
-### Projeto complementar opcional — DIO
-
-Criando modelos com Python e Machine Learning para prever a evolução da COVID-19 no Brasil.
-
-Link:
-https://www.dio.me/projects/criando-modelos-com-python-e-machine-learning-para-prever-a-evolucao-do-covid-19-no-brasil
-
-Realizar somente se contribuir para preencher uma lacuna de aprendizado.
-
-Não constitui obrigação.
+> Se compatível, teste o servidor com o Hermes. **Não** é obrigatório integrar ao Mini Agent Harness.
 
 ---
 
-## 19. PREPARAÇÃO PARA DEEP LEARNING
+## 🪜 Etapa 06 — RAG (Retrieval Augmented Generation)
 
-### Conteúdos fundamentais
+| Status | Material |
+|:-:|---|
+| 🟢 | **Aula Completaça de Agentes RAG** · Hashtag Programação (YouTube)<br>📺 [youtube.com/watch?v=XqG3RN6VzDw](https://www.youtube.com/watch?v=XqG3RN6VzDw)<br>*Confirmar o vídeo. Se indisponível, buscar no canal a aula de agentes RAG ou o projeto de agente completo com Python e LangChain. Escolher **uma** aula.* |
+| 🟡 | **Otimizando com RAG** · DIO (só lacunas)<br>🔗 [dio.me/courses/otimizar-atraves-retrieval-augmented-generation-rag](https://www.dio.me/courses/otimizar-atraves-retrieval-augmented-generation-rag) |
 
-- [ ] Neurônios artificiais.
-- [ ] Pesos.
-- [ ] Bias.
-- [ ] Funções de ativação.
-- [ ] Camadas de redes neurais.
-- [ ] Forward propagation.
-- [ ] Funções de perda.
-- [ ] Gradiente descendente.
-- [ ] Backpropagation.
-- [ ] Épocas.
-- [ ] Batches.
-- [ ] Learning rate.
-- [ ] Treinamento e validação de redes neurais.
+```mermaid
+flowchart LR
+    D["📄 Documentos"] --> C["✂️ Chunking"] --> E["🔢 Embeddings"] --> I["🗄️ Índice vetorial"]
+    Q["❓ Pergunta"] --> R["🔍 Busca semântica"]
+    I --> R --> X["📎 Contexto"] --> L["🧠 LLM"] --> A["💬 Resposta com fontes"]
+    style A fill:#2da44e,color:#fff
+```
 
-Não exigir especialização simultânea em PyTorch e TensorFlow.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Verificar inicialmente qual framework será utilizado no SENAI.
+- [ ] Fundamentos de RAG
+- [ ] Embeddings
+- [ ] Representações vetoriais
+- [ ] Similaridade entre vetores
+- [ ] Chunking
+- [ ] Indexação de documentos
+- [ ] Busca semântica
 
-### Curso de Deep Learning — SENAI
+</td>
+<td width="50%" valign="top">
 
-- [ ] Confirmar disponibilidade do curso em 2027.
-- [ ] Confirmar requisitos de matrícula.
-- [ ] Confirmar data de início.
-- [ ] Obter a ementa.
-- [ ] Identificar o framework utilizado.
-- [ ] Concluir a preparação necessária.
-- [ ] Realizar o curso.
-- [ ] Aplicar os conhecimentos em exercícios e projetos.
+- [ ] Recuperação de informações
+- [ ] Bancos e índices vetoriais
+- [ ] Contextualização das respostas
+- [ ] Citações e rastreabilidade
+- [ ] Avaliar a recuperação
+- [ ] Avaliar as respostas
+- [ ] Proteção contra instruções maliciosas em documentos
 
-Não inventar datas, ementas ou requisitos ainda não confirmados.
+</td>
+</tr>
+</table>
 
----
+### 🧪 Laboratório — Assistente de documentos
 
-## 20. HERMES AGENT COMO LABORATÓRIO CONTÍNUO
+Reaproveitar o projeto da aula da Hashtag, adaptando para responder sobre documentos próprios (documentação técnica, anotações, docs de projetos, documentos públicos, arquivos comerciais autorizados). **Não exigir outro projeto independente.**
 
-Utilizar o Hermes Agent durante 2027 como ferramenta pessoal e ambiente de experimentação técnica.
+- [ ] Selecionar documentos
+- [ ] Extrair e organizar conteúdo
+- [ ] Dividir em trechos
+- [ ] Gerar embeddings
+- [ ] Indexar
+- [ ] Implementar recuperação
+- [ ] Fornecer contexto ao modelo
+- [ ] Gerar respostas fundamentadas
+- [ ] Mostrar as fontes
+- [ ] Testar perguntas **respondíveis e não respondíveis**
+- [ ] Avaliar resultados
 
-### Conteúdos para explorar
-
-- [ ] Arquitetura geral do agente.
-- [ ] Configuração de modelos e provedores.
-- [ ] Gerenciamento de contexto.
-- [ ] Memória.
-- [ ] Skills.
-- [ ] Tool calling.
-- [ ] Ferramentas externas.
-- [ ] MCP.
-- [ ] Automações.
-- [ ] Agendamento de tarefas.
-- [ ] Logs.
-- [ ] Observabilidade.
-- [ ] Controle de permissões.
-- [ ] Consumo de recursos.
-- [ ] Limites de execução.
-- [ ] Configuração em VPS.
-- [ ] Segurança de credenciais.
-
-Explorar as funcionalidades conforme compatibilidade com a versão instalada.
-
-Consultar documentação e código-fonte quando necessário.
-
-### Aplicações reais
-
-- Planejamento pessoal.
-- Organização de estudos.
-- Acompanhamento de carreira.
-- Análise de vendas.
-- Gestão comercial.
-- Pesquisa tecnológica.
-- Organização de tarefas.
-- Apoio ao desenvolvimento de software.
-
-Manter autorização humana para ações financeiras, alterações importantes e operações de risco.
-
-O objetivo é compreender e utilizar melhor o Hermes, não reproduzir integralmente seu funcionamento.
+> 🏁 Concluído quando Gabriel entender o pipeline e souber identificar problemas na qualidade das respostas. Sem produto completo.
 
 ---
 
-## 21. MODELOS LOCAIS E EXPLORAÇÃO TECNOLÓGICA
+## 🪜 Etapa 07 — Automação Inteligente com n8n
 
-### Tecnologias para experimentação
+| Status | Material |
+|:-:|---|
+| 🟢 | **Curso Básico de Automações com n8n** · Hashtag No Code & IA<br>📺 [youtube.com/watch?v=WjvrjXH0odA](https://www.youtube.com/watch?v=WjvrjXH0odA) *(confirmar vídeo e sequência)* |
+| 🟡 | **Curso Básico de Agentes de IA** (Hashtag)<br>🔗 [hashtagtreinamentos.com/curso-basico-de-agentes-de-ia-no-code](https://www.hashtagtreinamentos.com/curso-basico-de-agentes-de-ia-no-code) · catálogo: [hashtag-free](https://www.hashtagtreinamentos.com/hashtag-free) |
+| 🟡 | **AI Automation com n8n** · DIO (só lacunas)<br>🔗 [dio.me/curso-ai-automation-com-n8n](https://www.dio.me/curso-ai-automation-com-n8n) · Sem treinamento pago adicional |
 
-- Ollama.
-- LM Studio.
-- Hugging Face.
-- Modelos com pesos abertos.
-- Claude Code.
-- Spring AI.
-- LangChain4j.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### Conteúdos relacionados a modelos locais
+- [ ] Instalação e configuração
+- [ ] Interface e funcionamento
+- [ ] Nodes e triggers
+- [ ] Workflows
+- [ ] Integração com APIs
+- [ ] Webhooks
+- [ ] Agendamento
+- [ ] Manipulação de dados
 
-- [ ] Diferenças entre execução local e execução na nuvem.
-- [ ] Fundamentos de quantização.
-- [ ] Consumo de RAM.
-- [ ] Consumo de VRAM.
-- [ ] Velocidade de inferência.
-- [ ] Limitações de hardware.
-- [ ] Integração de modelos locais com aplicações.
-- [ ] Comparação de qualidade, custo e desempenho.
+</td>
+<td width="50%" valign="top">
 
-Não estabelecer cursos completos obrigatórios para todas essas ferramentas.
+- [ ] Condições e decisões
+- [ ] Tratamento de falhas
+- [ ] Credenciais
+- [ ] Integração com modelos de IA
+- [ ] Integração com apps externos
+- [ ] Execução e monitoramento
 
-Não recomendar aquisição de hardware exclusivamente para estudar modelos locais nesta etapa.
+</td>
+</tr>
+</table>
 
-### Integração entre IA e Java
+**Projeto da formação:** *Construindo seu primeiro workflow automatizado profissional com n8n*. É **opcional** se a automação da revenda já demonstrar as mesmas competências.
 
-Avaliar posteriormente Spring AI e LangChain4j como possibilidades de incorporar inteligência artificial às aplicações Java.
+### 💼 Aplicação prática sugerida — Automação da revenda
 
-Essa avaliação deverá ser conciliada com o bloco de engenharia de software.
+```mermaid
+flowchart LR
+    A["⏰ Rotina programada"] --> B["📥 Coletar dados comerciais"] --> C["🐍 Análise ou serviço Python"] --> D["📊 Organizar indicadores"] --> E["🧠 IA interpreta, se preciso"] --> F["📨 Relatório no Telegram"]
+```
 
-Não exigir o estudo aprofundado dos dois frameworks simultaneamente.
+> ⚠️ Cálculos financeiros devem ser **determinísticos**. **Nunca** usar um LLM como única fonte de lucro, margem ou ROI. Não duplicar o que o Hermes já faz bem.
 
----
-
-## 22. RADAR SEMANAL DE INTELIGÊNCIA ARTIFICIAL
-
-Criar um hábito contínuo de atualização tecnológica durante 2027.
-
-Dedicação sugerida: duas horas por semana.
-
-Distribuição:
-
-- 30 minutos: notícias e lançamentos relevantes.
-- 30 minutos: videoaulas, explicações e mudanças técnicas.
-- 60 minutos: experimentação prática.
-
-### Fontes de acompanhamento em português
-
-- Hashtag Programação: https://www.youtube.com/@HashtagProgramacao
-- Hashtag No Code & IA: https://www.youtube.com/results?search_query=Hashtag+No+Code+IA
-- Didática Tech: https://www.youtube.com/@Did%C3%A1ticaTech
-- QuantBrasil: https://www.youtube.com/results?search_query=Rafael+Quintanilha+QuantBrasil
-- Asimov Academy: https://www.youtube.com/results?search_query=Asimov+Academy
-- Programação Dinâmica: https://www.youtube.com/@pgdinamica
-- Curso em Vídeo: https://www.youtube.com/@CursoemVideo
-
-Selecionar conteúdos relevantes, sem obrigação de acompanhar todos. O Hermes pode resumir notícias e fontes primárias em português; não exigir leitura de artigos internacionais.
-
-### Critérios de seleção
-
-Priorizar novidades relacionadas a:
-
-- Engenharia de software com IA.
-- Agentes.
-- Agent harness.
-- Engenharia de contexto.
-- MCP.
-- RAG.
-- Modelos de linguagem.
-- Automação.
-- Ferramentas de desenvolvimento.
-- Modelos locais.
-- Novas aplicações tecnológicas.
-
-Evitar transformar acompanhamento de notícias em consumo excessivo de conteúdo.
-
-Considerar a configuração do Hermes para gerar resumos semanais, mediante configuração e autorização específicas.
-
-O radar não deverá aumentar indefinidamente a quantidade de cursos obrigatórios.
+**🎯 Critério de aprendizagem:** saber quando usar **script Python**, **workflow n8n**, **agente de IA** ou uma **combinação**.
 
 ---
 
-## 23. CONTEÚDOS DESCARTADOS, OPCIONAIS OU ADIADOS
+## 🪜 Etapa 08 — Engenharia Avançada e Orquestração
 
-### Bootcamps descartados ou substituídos
+### 🟢 Formação Avançada em Orquestração de Agentes de IA · *DIO*
+🔗 [dio.me/formacao-avancada-em-orquestracao-de-agentes-de-ia](https://www.dio.me/formacao-avancada-em-orquestracao-de-agentes-de-ia) · Formação avançada prioritária
 
-Afya — Agentes de IA para Desenvolvedores:
-https://www.dio.me/bootcamp/afya-agentes-de-ia-para-desenvolvedores
+**Pré-requisitos recomendados:** fundamentos de LLMs · tool calling · agent loops · engenharia de contexto · integração de ferramentas · fundamentos de MCP · agentes simples.
 
-Motivo: menor alinhamento com a profundidade técnica desejada e possíveis redundâncias.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-BairesDev — Machine Learning Training:
-https://www.dio.me/bootcamp/bairesdev-machine-learning-training
+- [ ] LangGraph
+- [ ] Fundamentos de LangChain
+- [ ] Grafos de execução
+- [ ] Gerenciamento de estado
+- [ ] Persistência
+- [ ] Orquestração de tarefas
+- [ ] Sistemas multiagentes
+- [ ] Roteamento de tarefas
 
-Motivo: redundância com a formação Machine Learning Specialist. Reavaliar somente como alternativa.
+</td>
+<td width="50%" valign="top">
 
-AWS — Agentes de IA em Campo:
-https://www.dio.me/bootcamp/aws-agentes-de-ia-em-campo
+- [ ] Supervisão humana (human-in-the-loop)
+- [ ] Observabilidade
+- [ ] Avaliação de agentes
+- [ ] Tratamento de falhas
+- [ ] Segurança
+- [ ] Controle de permissões
+- [ ] Limitação de custos e execução
+- [ ] Integração com ferramentas externas
 
-Decisão: adiar para a trilha de AWS.
+</td>
+</tr>
+</table>
 
-### Formações não prioritárias
+Complementar lacunas com videoaulas em português e prática assistida pelo Codex.
 
-Inteligência Artificial na Prática:
-https://www.dio.me/curso-inteligencia-artificial
+**🏁 Projeto final:** realizar o projeto final da formação, priorizando uma aplicação que resolva um problema real ou demonstre claramente uma competência.
 
-Decisão: utilizar somente como consulta complementar.
+> 💡 **Não use múltiplos agentes** quando um único agente ou workflow determinístico bastar. Não é obrigação transformar o Mini Agent Harness em plataforma avançada.
 
-Inteligência Artificial Aplicada a Negócios:
-https://www.dio.me/formacao-inteligencia-artificial-aplicada-negocios
-
-Decisão: não realizar nesta trilha.
-
-### Projetos opcionais
-
-Assistente virtual com inteligência artificial:
-https://www.dio.me/projects/construa-seu-assistente-virtual-com-inteligencia-artificial
-
-Modelos preditivos de COVID-19:
-https://www.dio.me/projects/criando-modelos-com-python-e-machine-learning-para-prever-a-evolucao-do-covid-19-no-brasil
-
-Agente analista da revenda: possível evolução do projeto de análise de dados, caso exista necessidade real.
-
-### Projetos adiados
-
-Fábrica de agentes com Azure AI Foundry:
-https://www.dio.me/projects/gerenciando-uma-fabrica-de-agentes-com-azure-ia-foundry
-
-Reconhecimento facial com Deep Learning:
-https://www.dio.me/projects/criando-uma-aplicacao-para-o-reconhecimento-facial-com-deep-learning
-
-### Materiais removidos da versão internacional
-
-Microsoft Generative AI for Beginners, Hugging Face AI Agents Course e Context Course, artigos da Anthropic, Claude Academy, LangChain Academy, n8n Academy, Google ML Crash Course e Inria/scikit-learn MOOC não fazem parte da trilha obrigatória. Não reintroduzir como cursos. Hugging Face continua apenas como tecnologia opcional de experimentação de modelos.
-
-### Conhecimentos fora da prioridade inicial
-
-- Treinamento de LLMs do zero.
-- Fine-tuning avançado.
-- Reinforcement Learning avançado.
-- MLOps avançado.
-- Visão computacional avançada.
-- Especialização simultânea em todos os frameworks de agentes.
-- Engenharia de prompts básica extensa.
-- Vibe coding introdutório.
-- Desenvolvimento de aplicações com Lovable.
-- Infraestrutura complexa para treinamento de modelos.
-- Amazon Bedrock, até a trilha de AWS.
-- Azure AI Foundry, até existir necessidade específica.
-
-Conteúdos descartados não deverão retornar automaticamente ao planejamento.
+**📚 Consulta:** [LangChain e LangGraph](https://docs.langchain.com/) · [CrewAI](https://docs.crewai.com/)
 
 ---
 
-## 24. ESTRATÉGIA DE PROJETOS
+## 📈 Trilha paralela — Machine Learning
 
-Diferenciar claramente três categorias de projetos.
+**Objetivo:** base prática e conceitual para entender treinamento e avaliação de modelos e se preparar para Deep Learning no SENAI. **Não** é especialização em ciência de dados nem em treinar grandes LLMs.
 
-### Projetos educacionais
+### 🟢 Formação Machine Learning Specialist · *DIO*
+🔗 [dio.me/curso-machine-learning](https://www.dio.me/curso-machine-learning)
 
-Possuem objetivos técnicos específicos e critérios de conclusão.
+| Módulo | Status |
+|---|:-:|
+| 1 · Introdução ao Machine Learning | 🟢 |
+| 2 · Programação para Machine Learning | 🟢 |
+| 3 · Algoritmos de Treinamento | 🟢 |
+| 4 · Teoria do Aprendizado Estatístico | 🟢 |
+| 5 · Fundamentos e Práticas de Deep Learning | ⏳ |
+| 6 · Frameworks de Deep Learning | ⏳ |
+| 7 · Processamento de Imagens | ⏳ |
+| 8 · Visão Computacional | ⏳ |
 
-Exemplos:
+Reavaliar os módulos adiados **depois de conhecer a ementa do SENAI**.
 
-- Mini Agent Harness.
-- Servidor MCP.
-- Assistente RAG.
-- Agente SQL.
-- Projetos dos cursos e formações.
+<details>
+<summary><b>📚 Cursos individuais da DIO e materiais complementares</b></summary>
 
-Esses projetos não possuem obrigação de manutenção contínua.
+<br>
 
-### Projetos com aplicação real
+Fazer dentro da formação quando disponíveis; usar as versões individuais só se necessário.
 
-Possuem finalidade operacional ou comercial.
+- [Introdução ao Machine Learning](https://www.dio.me/courses/introducao-ao-machine-learning)
+- [Treinamento Supervisionado para ML](https://www.dio.me/courses/treinamento-supervisionado-para-ml)
+- [Treinamento Não Supervisionado em ML](https://www.dio.me/courses/treinamento-nao-supervisionado-em-ml)
+- [Modelos de ML: Métricas de Avaliação de Desempenho](https://www.dio.me/courses/modelos-de-ml-metricas-de-avaliacao-de-desempenho)
 
-Exemplos:
+**🔵 Didática Tech** (videoaulas em português para reforçar matemática, estatística, algoritmos e redes neurais; não repetir o que já aprendeu na DIO):
+[Introdução a Machine Learning](https://didatica.tech/curso-introducao-a-machine-learning/) · [Playlists de Redes Neurais e Deep Learning](https://www.youtube.com/@Did%C3%A1ticaTech/playlists)
 
-- Bot de promoções.
-- Sistema de análise da revenda.
-- Automações comerciais com n8n.
-- Utilização e aprimoramento do Hermes.
+**⏳ Curso de ML do SENAI**: 🔗 [pasta no Drive](https://drive.google.com/drive/folders/1fN7SyneH080H-HUmEIdQiHlF6mWsu7Kf?usp=sharing) · Status: **aguardando autorização de acesso**. Não presumir o conteúdo.
 
-Esses projetos poderão receber manutenção e evolução enquanto permanecerem úteis.
+Depois de receber acesso:
+- [ ] Analisar o material
+- [ ] Identificar a ementa
+- [ ] Comparar com a formação da DIO
+- [ ] Eliminar redundâncias
+- [ ] Selecionar conteúdos complementares
+- [ ] Atualizar o planejamento
 
-### Projetos de portfólio
+</details>
 
-Possuem como objetivo demonstrar competências profissionais.
+### 🧮 Matemática e estatística aplicadas
 
-Exemplo principal:
+*Estude conforme a aplicação em ML. Sem matemática universitária avançada antes de começar a praticar.*
 
-- Monitoramento de produção industrial com análise de dados e Machine Learning.
+| 📊 Estatística e probabilidade | 📐 Álgebra linear | ∫ Cálculo aplicado |
+|---|---|---|
+| <ul><li>[ ] Média, mediana, moda</li><li>[ ] Variância e desvio padrão</li><li>[ ] Probabilidade</li><li>[ ] Distribuições</li><li>[ ] Correlação</li><li>[ ] Covariância</li></ul> | <ul><li>[ ] Vetores</li><li>[ ] Matrizes</li><li>[ ] Operações matriciais</li><li>[ ] Produto escalar</li><li>[ ] Representações multidimensionais</li></ul> | <ul><li>[ ] Funções matemáticas</li><li>[ ] Derivadas</li><li>[ ] Gradientes</li><li>[ ] Gradiente descendente</li><li>[ ] Minimização de funções de perda</li></ul> |
 
-Priorizar qualidade, documentação, capacidade de explicação e aplicação prática.
+### 🌲 Algoritmos
 
-Não transformar todo laboratório em uma aplicação comercial ou projeto permanente.
+| Prioridade | Algoritmos |
+|---|---|
+| 🔥🔥 **Muito alta** | <ul><li>[ ] Regressão linear</li><li>[ ] Regressão logística</li></ul> |
+| 🔥 **Alta** | <ul><li>[ ] Árvores de decisão</li><li>[ ] Random Forest</li><li>[ ] K-Means</li></ul> |
+| ⚖️ **Intermediária** | <ul><li>[ ] K-Nearest Neighbors</li><li>[ ] Naive Bayes</li><li>[ ] Isolation Forest</li></ul> |
+| 📖 **Introdutório** | <ul><li>[ ] Support Vector Machines</li><li>[ ] PCA</li></ul> |
 
-Adotar como princípio:
+**Competências práticas**
+- [ ] Aprendizado supervisionado e não supervisionado
+- [ ] Identificar problemas de regressão, classificação e clustering
+- [ ] Preparar conjuntos de dados e selecionar características
+- [ ] Tratar dados ausentes
+- [ ] Normalização e padronização
+- [ ] Treinar modelos com **scikit-learn**
+- [ ] Fazer previsões e comparar algoritmos
+- [ ] Identificar limitações dos modelos
 
-Projetos educacionais precisam ensinar alguma coisa. Projetos de longo prazo precisam resolver algum problema.
+> Não é preciso implementar todos os algoritmos do zero. Priorize **compreender, escolher, implementar e avaliar**.
+
+### 📏 Avaliação de modelos (competência central)
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**🧪 Método**
+- [ ] Treino / validação / teste
+- [ ] Validação cruzada
+- [ ] Overfitting
+- [ ] Underfitting
+- [ ] Vazamento de dados
+- [ ] Baselines
+
+</td>
+<td width="33%" valign="top">
+
+**📊 Métricas**
+- [ ] Matriz de confusão
+- [ ] Accuracy
+- [ ] Precision
+- [ ] Recall
+- [ ] F1-score
+- [ ] MAE · RMSE · R²
+
+</td>
+<td width="33%" valign="top">
+
+**🧠 Julgamento**
+- [ ] Escolher a métrica certa
+- [ ] Interpretar resultados
+- [ ] Identificar modelos inadequados
+
+</td>
+</tr>
+</table>
+
+> 💡 Gabriel deve entender **por que métricas altas não garantem** que um modelo seja confiável ou útil.
+
+### 🏭 Projeto aplicado de ML — evolução do monitor industrial
+
+Reaproveitar o projeto industrial do Bloco 01. Escolher **uma única** aplicação inicial: detecção de anomalias · previsão de atrasos · classificação de riscos operacionais · identificação de padrões · análise preditiva de indicadores.
+
+- [ ] Definir o problema
+- [ ] Escolher base pública ou sintética
+- [ ] Preparar os dados
+- [ ] Definir métrica de avaliação
+- [ ] Construir um modelo de referência (baseline)
+- [ ] Treinar um modelo adequado
+- [ ] Avaliar resultados
+- [ ] Comparar com o baseline
+- [ ] Identificar limitações
+- [ ] Documentar
+
+> 🔒 Nada de informações industriais confidenciais. **Não** apresentar resultados simulados como se fossem de empresa real. Se o projeto industrial não estiver pronto antes do SENAI, faça um laboratório independente com dados públicos.
+> 🔵 *Opcional:* [Prever a evolução da COVID-19 no Brasil](https://www.dio.me/projects/criando-modelos-com-python-e-machine-learning-para-prever-a-evolucao-do-covid-19-no-brasil), só se preencher alguma lacuna.
+
+### 🧠 Preparação para Deep Learning
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Conteúdos fundamentais**
+- [ ] Neurônios artificiais
+- [ ] Pesos e bias
+- [ ] Funções de ativação
+- [ ] Camadas de redes neurais
+- [ ] Forward propagation
+- [ ] Funções de perda
+- [ ] Gradiente descendente
+- [ ] Backpropagation
+- [ ] Épocas, batches, learning rate
+- [ ] Treino e validação de redes neurais
+
+> Sem especialização simultânea em PyTorch e TensorFlow. Descubra primeiro qual framework o SENAI usa.
+
+</td>
+<td width="50%" valign="top">
+
+**Curso de Deep Learning do SENAI**
+- [ ] Confirmar disponibilidade em 2027
+- [ ] Confirmar requisitos de matrícula
+- [ ] Confirmar data de início
+- [ ] Obter a ementa
+- [ ] Identificar o framework
+- [ ] Concluir a preparação necessária
+- [ ] Realizar o curso
+- [ ] Aplicar em exercícios e projetos
+
+> ⚠️ **Não inventar** datas, ementas ou requisitos ainda não confirmados.
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 25. CHECKLIST DE COMPETÊNCIAS
+## 🧠 Hermes Agent — Laboratório contínuo
 
-### Fundamentos de inteligência artificial
+Usar o Hermes durante 2027 como **ferramenta pessoal e ambiente de experimentação**. O objetivo é entender e usar melhor, **não** reproduzir seu funcionamento.
 
-- [ ] Compreender LLMs.
-- [ ] Compreender tokens.
-- [ ] Compreender janelas de contexto.
-- [ ] Compreender embeddings.
-- [ ] Compreender inferência.
-- [ ] Identificar limitações e alucinações.
-- [ ] Consumir APIs de modelos de linguagem.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### Engenharia de agentes
+**🔬 O que explorar**
+- [ ] Arquitetura geral
+- [ ] Modelos e provedores
+- [ ] Gerenciamento de contexto
+- [ ] Memória
+- [ ] Skills
+- [ ] Tool calling e ferramentas externas
+- [ ] MCP
+- [ ] Automações e agendamento
 
-- [ ] Desenvolver um agente simples.
-- [ ] Implementar tool calling.
-- [ ] Utilizar structured outputs.
-- [ ] Implementar agent loops.
-- [ ] Gerenciar histórico.
-- [ ] Gerenciar estado.
-- [ ] Compreender agent harness.
-- [ ] Implementar ferramentas.
-- [ ] Validar argumentos.
-- [ ] Limitar a execução.
-- [ ] Tratar falhas.
-- [ ] Implementar permissões.
-- [ ] Avaliar o comportamento de agentes.
+</td>
+<td width="50%" valign="top">
 
-### Engenharia de contexto
+- [ ] Logs e observabilidade
+- [ ] Controle de permissões
+- [ ] Consumo de recursos
+- [ ] Limites de execução
+- [ ] Configuração em VPS
+- [ ] Segurança de credenciais
 
-- [ ] Selecionar informações relevantes.
-- [ ] Gerenciar a janela de contexto.
-- [ ] Compreender memória persistente.
-- [ ] Recuperar informações.
-- [ ] Identificar problemas de contexto.
+</td>
+</tr>
+</table>
 
-### MCP e RAG
+**🏠 Aplicações reais:** planejamento pessoal · organização de estudos · acompanhamento de carreira · análise de vendas · gestão comercial · pesquisa tecnológica · organização de tarefas · apoio ao desenvolvimento.
 
-- [ ] Configurar servidores MCP.
-- [ ] Desenvolver um servidor MCP simples.
-- [ ] Integrar ferramentas externas.
-- [ ] Construir um pipeline RAG.
-- [ ] Gerar embeddings.
-- [ ] Recuperar documentos.
-- [ ] Avaliar respostas fundamentadas.
-- [ ] Compreender riscos das integrações.
-
-### Automação e orquestração
-
-- [ ] Desenvolver workflows com n8n.
-- [ ] Integrar APIs.
-- [ ] Utilizar webhooks.
-- [ ] Agendar tarefas.
-- [ ] Monitorar workflows.
-- [ ] Utilizar CrewAI.
-- [ ] Compreender LangGraph.
-- [ ] Compreender sistemas multiagentes.
-- [ ] Implementar supervisão humana.
-- [ ] Identificar quando não utilizar agentes.
-
-### Machine Learning
-
-- [ ] Compreender aprendizado supervisionado.
-- [ ] Compreender aprendizado não supervisionado.
-- [ ] Preparar dados.
-- [ ] Treinar modelos simples.
-- [ ] Utilizar scikit-learn.
-- [ ] Avaliar modelos.
-- [ ] Identificar overfitting.
-- [ ] Identificar vazamento de dados.
-- [ ] Selecionar métricas adequadas.
-- [ ] Compreender fundamentos de redes neurais.
+> 🛑 Manter **autorização humana** para ações financeiras, mudanças importantes e operações de risco. Explore conforme a compatibilidade com a versão instalada.
 
 ---
 
-## 26. INDICADORES DE ACOMPANHAMENTO
+## 🖥️ Modelos locais e exploração tecnológica
 
-Criar um painel de acompanhamento contendo:
+**Para experimentar:** Ollama · LM Studio · Hugging Face · modelos de pesos abertos · Claude Code · Spring AI · LangChain4j
 
-- Bootcamps iniciados e concluídos.
-- Formações iniciadas e concluídas.
-- Cursos concluídos.
-- Laboratórios realizados.
-- Projetos concluídos.
-- Competências adquiridas.
-- Horas de estudo.
-- Horas de experimentação.
-- Tecnologias exploradas.
-- Aplicações reais desenvolvidas.
-- Principais dificuldades.
-- Conteúdos que necessitam revisão.
+- [ ] Execução local × nuvem
+- [ ] Quantização (fundamentos)
+- [ ] Consumo de RAM e VRAM
+- [ ] Velocidade de inferência
+- [ ] Limitações de hardware
+- [ ] Integrar modelos locais a aplicações
+- [ ] Comparar qualidade, custo e desempenho
 
-Utilizar a mesma escala de autoavaliação técnica definida no Bloco 01:
-
-0 — Nunca estudei.
-
-1 — Conheço a teoria.
-
-2 — Faço com auxílio.
-
-3 — Faço sozinho.
-
-4 — Domino e consigo explicar.
-
-Registrar níveis inicial, atual e desejado.
-
-Não considerar certificados como única evidência de aprendizagem.
-
-### Critérios de conclusão de competências
-
-Gabriel deverá conseguir:
-
-1. Explicar o conceito.
-2. Identificar quando utilizar.
-3. Compreender uma implementação.
-4. Modificar a solução.
-5. Identificar falhas.
-6. Validar resultados.
-7. Compreender limitações e riscos.
-
-A utilização de inteligência artificial durante os estudos é permitida e incentivada, desde que exista compreensão técnica.
+> 🚫 Sem curso completo obrigatório para cada ferramenta. **Não** comprar hardware só para estudar modelos locais.
+> ☕ **IA + Java:** avaliar Spring AI e LangChain4j depois, em conjunto com o Bloco 03. Sem estudo aprofundado dos dois ao mesmo tempo.
 
 ---
 
-## 27. INSTRUÇÕES DE DOCUMENTAÇÃO NO PDF
+## 📡 Radar semanal de IA
+
+**⏱️ 2 horas por semana**
+
+| 📰 Notícias e lançamentos | 🎓 Videoaulas e mudanças técnicas | 🧪 Experimentação prática |
+|:-:|:-:|:-:|
+| **30 min** | **30 min** | **60 min** |
+
+**Fontes em português** (sem obrigação de acompanhar todas):
+
+- [Hashtag Programação](https://www.youtube.com/@HashtagProgramacao)
+- [Hashtag No Code & IA](https://www.youtube.com/results?search_query=Hashtag+No+Code+IA)
+- [Didática Tech](https://www.youtube.com/@Did%C3%A1ticaTech)
+- [QuantBrasil](https://www.youtube.com/results?search_query=Rafael+Quintanilha+QuantBrasil)
+- [Asimov Academy](https://www.youtube.com/results?search_query=Asimov+Academy)
+- [Programação Dinâmica](https://www.youtube.com/@pgdinamica)
+- [Curso em Vídeo](https://www.youtube.com/@CursoemVideo)
+
+**Priorizar:** engenharia de software com IA · agentes · agent harness · engenharia de contexto · MCP · RAG · LLMs · automação · ferramentas de desenvolvimento · modelos locais · novas aplicações.
+
+> O Hermes pode resumir notícias e fontes em português, se configurado e autorizado. **Evite** virar consumo excessivo de conteúdo e **não** deixe o radar aumentar a lista de cursos obrigatórios.
+
+---
+
+## 🧭 Estratégia de projetos
+
+| Tipo | Para quê | Exemplos | Manutenção |
+|---|---|---|---|
+| 🎓 **Educacionais** | Ensinar algo específico, com critério de conclusão | Mini Agent Harness · Servidor MCP · Assistente RAG · Agente SQL · projetos dos cursos | ❌ Nenhuma obrigação |
+| 🏭 **Aplicação real** | Finalidade operacional ou comercial | Bot de promoções · análise da revenda · automações com n8n · Hermes | ✅ Enquanto forem úteis |
+| 🏆 **Portfólio** | Demonstrar competência profissional | Monitoramento de produção industrial com dados e ML | ✅ Qualidade, documentação e capacidade de explicar |
+
+> 💬 **Princípio:** *projetos educacionais precisam ensinar alguma coisa; projetos de longo prazo precisam resolver algum problema.* Nem todo laboratório vira aplicação comercial.
+
+---
+
+## 🗑️ Descartado, opcional ou adiado
+
+<details>
+<summary><b>Ver a lista completa (clique para abrir)</b></summary>
+
+<br>
+
+### 🔴 Bootcamps descartados ou substituídos
+
+| Bootcamp | Decisão |
+|---|---|
+| [Afya: Agentes de IA para Desenvolvedores](https://www.dio.me/bootcamp/afya-agentes-de-ia-para-desenvolvedores) | 🔴 Menor alinhamento com a profundidade técnica desejada e possíveis redundâncias |
+| [BairesDev: Machine Learning Training](https://www.dio.me/bootcamp/bairesdev-machine-learning-training) | 🔴 Redundante com o ML Specialist (reavaliar só como alternativa) |
+| [AWS: Agentes de IA em Campo](https://www.dio.me/bootcamp/aws-agentes-de-ia-em-campo) | ⏳ Adiado para a trilha de AWS |
+
+### 🔵 Formações não prioritárias
+
+- [Inteligência Artificial na Prática](https://www.dio.me/curso-inteligencia-artificial): só consulta complementar
+- [IA Aplicada a Negócios](https://www.dio.me/formacao-inteligencia-artificial-aplicada-negocios): não realizar nesta trilha
+
+### 🔵 Projetos opcionais
+- [Assistente virtual com IA](https://www.dio.me/projects/construa-seu-assistente-virtual-com-inteligencia-artificial)
+- [Modelos preditivos de COVID-19](https://www.dio.me/projects/criando-modelos-com-python-e-machine-learning-para-prever-a-evolucao-do-covid-19-no-brasil)
+- Agente analista da revenda: possível evolução da análise de dados, **se houver necessidade real**
+
+### ⏳ Projetos adiados
+- [Fábrica de agentes com Azure AI Foundry](https://www.dio.me/projects/gerenciando-uma-fabrica-de-agentes-com-azure-ia-foundry)
+- [Reconhecimento facial com Deep Learning](https://www.dio.me/projects/criando-uma-aplicacao-para-o-reconhecimento-facial-com-deep-learning)
+
+### 🌐 Materiais removidos (versão internacional)
+
+Microsoft Generative AI for Beginners · Hugging Face AI Agents Course e Context Course · artigos da Anthropic · Claude Academy · LangChain Academy · n8n Academy · Google ML Crash Course · Inria/scikit-learn MOOC. **Não reintroduzir como cursos.** O Hugging Face segue só como tecnologia opcional de experimentação.
+
+### 🚧 Fora da prioridade inicial
+
+Treinamento de LLMs do zero · fine-tuning avançado · Reinforcement Learning avançado · MLOps avançado · visão computacional avançada · especialização em todos os frameworks de agentes · prompt engineering básico extenso · vibe coding introdutório · Lovable · infraestrutura complexa de treinamento · Amazon Bedrock (até a trilha de AWS) · Azure AI Foundry (até haver necessidade).
+
+> Conteúdos descartados **não voltam automaticamente** ao planejamento.
+
+</details>
+
+---
+
+## ✅ Checklist de competências
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 🧠 Fundamentos de IA
+- [ ] LLMs
+- [ ] Tokens
+- [ ] Janelas de contexto
+- [ ] Embeddings
+- [ ] Inferência
+- [ ] Limitações e alucinações
+- [ ] APIs de LLMs
+
+### 🔄 Engenharia de contexto
+- [ ] Selecionar informação relevante
+- [ ] Gerenciar a janela de contexto
+- [ ] Memória persistente
+- [ ] Recuperar informações
+- [ ] Identificar problemas de contexto
+
+</td>
+<td width="33%" valign="top">
+
+### 🤖 Engenharia de agentes
+- [ ] Agente simples
+- [ ] Tool calling
+- [ ] Structured outputs
+- [ ] Agent loops
+- [ ] Histórico e estado
+- [ ] Agent harness
+- [ ] Implementar ferramentas
+- [ ] Validar argumentos
+- [ ] Limitar execução
+- [ ] Tratar falhas
+- [ ] Permissões
+- [ ] Avaliar comportamento
+
+### 🔌 MCP e RAG
+- [ ] Configurar servidores MCP
+- [ ] Desenvolver um servidor MCP
+- [ ] Integrar ferramentas externas
+- [ ] Pipeline RAG
+- [ ] Embeddings e recuperação
+- [ ] Avaliar respostas fundamentadas
+- [ ] Riscos das integrações
+
+</td>
+<td width="33%" valign="top">
+
+### ⚙️ Automação e orquestração
+- [ ] Workflows n8n
+- [ ] Integrar APIs
+- [ ] Webhooks
+- [ ] Agendar tarefas
+- [ ] Monitorar workflows
+- [ ] CrewAI
+- [ ] LangGraph
+- [ ] Sistemas multiagentes
+- [ ] Supervisão humana
+- [ ] Identificar quando **não** usar agentes
+
+### 📈 Machine Learning
+- [ ] Supervisionado e não supervisionado
+- [ ] Preparar dados
+- [ ] Treinar modelos simples
+- [ ] scikit-learn
+- [ ] Avaliar modelos
+- [ ] Overfitting
+- [ ] Vazamento de dados
+- [ ] Métricas adequadas
+- [ ] Fundamentos de redes neurais
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📈 Acompanhamento
+
+Usar a **mesma escala do Bloco 01**: `0` nunca estudei · `1` conheço a teoria · `2` faço com auxílio · `3` faço sozinho · `4` domino e explico. Registrar nível **inicial, atual e desejado**.
+
+| Indicador | Registro |
+|---|---|
+| Bootcamps / formações / cursos iniciados e concluídos | |
+| Laboratórios realizados | |
+| Projetos concluídos | |
+| Competências adquiridas | |
+| Horas de estudo e de experimentação | |
+| Tecnologias exploradas | |
+| Aplicações reais desenvolvidas | |
+| Principais dificuldades | |
+| Conteúdos a revisar | |
+
+### 🏁 Uma competência está concluída quando Gabriel consegue:
+1. Explicar o conceito
+2. Identificar quando usar
+3. Entender uma implementação
+4. Modificar a solução
+5. Identificar falhas
+6. Validar resultados
+7. Entender limitações e riscos
+
+> 🎓 Certificados **não** são a única evidência de aprendizado. Usar IA nos estudos é permitido e incentivado, desde que haja compreensão técnica.
+
+---
+
+<details>
+<summary><b>📄 Instruções de documentação para o PDF mestre (para o Codex)</b></summary>
+
+<br>
 
 Ao incorporar este bloco ao PDF mestre de planejamento de 2027:
 
-- Criar uma seção exclusiva intitulada “Inteligência Artificial, Agentes e Machine Learning”.
-- Apresentar o objetivo profissional e o direcionamento da trilha.
-- Representar visualmente a distribuição sugerida de 75% para engenharia de IA e 25% para ML e DL.
-- Criar um roadmap visual das etapas.
-- Incluir todos os links de forma clicável.
-- Diferenciar conteúdos obrigatórios, parciais, opcionais, alternativos, adiados e descartados.
-- Apresentar checklists de cursos, formações e projetos.
-- Criar uma representação visual simplificada da arquitetura de um agente.
-- Criar uma representação visual do agent harness.
-- Criar diagramas conceituais de MCP e RAG.
-- Documentar o escopo limitado do Mini Agent Harness.
-- Diferenciar projetos educacionais de projetos permanentes.
-- Criar uma seção exclusiva para Machine Learning.
-- Destacar os requisitos de preparação para Deep Learning.
-- Criar uma seção de exploração técnica do Hermes Agent.
-- Criar uma página ou seção de acompanhamento do Radar de IA.
-- Incluir espaços para datas, anotações e revisões.
-- Criar tabelas de autoavaliação técnica.
-- Manter consistência visual com o Bloco 01.
-- Evitar duplicação de conteúdos e projetos.
-- Não contabilizar um mesmo curso em dois blocos.
-- Não transformar sugestões opcionais em metas obrigatórias.
-- Verificar links, disponibilidade e ementas antes da geração definitiva.
-- Registrar explicitamente materiais indisponíveis ou dependências pendentes.
-- Não inventar datas de início, requisitos ou detalhes dos cursos do SENAI.
-- Manter o documento legível em formato digital e impresso.
+- Criar uma seção exclusiva "Inteligência Artificial, Agentes e Machine Learning"
+- Apresentar o objetivo profissional e o direcionamento da trilha
+- Representar visualmente a distribuição de 75% (engenharia de IA) e 25% (ML e DL)
+- Criar roadmap visual das etapas
+- Incluir todos os links de forma clicável
+- Diferenciar conteúdos obrigatórios, parciais, opcionais, alternativos, adiados e descartados
+- Apresentar checklists de cursos, formações e projetos
+- Criar representações visuais simplificadas da arquitetura de um agente, do agent harness e diagramas de MCP e RAG
+- Documentar o escopo limitado do Mini Agent Harness
+- Diferenciar projetos educacionais de projetos permanentes
+- Criar seção exclusiva de Machine Learning e destacar os requisitos de preparação para Deep Learning
+- Criar seção de exploração técnica do Hermes Agent e página de acompanhamento do Radar de IA
+- Incluir espaços para datas, anotações e revisões, e tabelas de autoavaliação técnica
+- Manter consistência visual com o Bloco 01; evitar duplicação de conteúdos e projetos
+- Não contabilizar um mesmo curso em dois blocos; não transformar sugestões opcionais em metas obrigatórias
+- Verificar links, disponibilidade e ementas antes da geração definitiva; registrar materiais indisponíveis ou dependências pendentes
+- Não inventar datas de início, requisitos ou detalhes dos cursos do SENAI
+- Manter o documento legível em formato digital e impresso
 
-Este bloco deverá ser integrado aos demais blocos do Planejamento Estratégico 2027, preservando as decisões anteriores e evitando sobrecarga de atividades.
+Este bloco deve ser integrado aos demais blocos do Planejamento Estratégico 2027, preservando as decisões anteriores e evitando sobrecarga de atividades.
 
+</details>
+
+---
+
+<div align="center">
+
+⬅️ [Bloco 01 · Python](Bloco_01_Python_Automacao_e_Dados.md) · 🗓️ [Plano Mensal](Plano_Mensal_2027_Integrado.md) · ➡️ [Bloco 03 · Java](Bloco_03_Java_e_Engenharia_de_Software.md)
+
+</div>
