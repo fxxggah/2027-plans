@@ -8,6 +8,7 @@
 ![Meta](https://img.shields.io/badge/meta-est%C3%A1gio%20em%20tecnologia-2da44e?style=for-the-badge)
 ![Stack](https://img.shields.io/badge/foco-Java%20%2B%20Python%20%2B%20IA-f0883e?style=for-the-badge)
 ![Formato](https://img.shields.io/badge/formato-Markdown-6e7681?style=for-the-badge)
+![Versão](https://img.shields.io/badge/vers%C3%A3o-dez%2F2026-8957e5?style=for-the-badge)
 
 [🧭 Visão geral](#-visão-geral) •
 [📚 Blocos](#-os-blocos) •
@@ -49,7 +50,7 @@ Cada bloco é independente, mas todos conversam com o plano mensal.
 | ☕ **03** | **Java e Engenharia de Software** | Linux, Docker, Spring Security, testes, CI/CD, arquitetura, mensageria, MongoDB e AWS | [abrir](Bloco_03_Java_e_Engenharia_de_Software.md) |
 | 💼 **04** | **Carreira, Estágio e Embraer** | Estratégia de busca, empresas-alvo, currículos, portfólio, entrevistas e networking | [abrir](Bloco_04_Carreira_Estagio_e_Embraer.md) |
 | 🇺🇸 **05** | **Inglês** | Foco em listening e speaking, com rotina diária de 15 minutos | [abrir](Bloco_05_Ingles.md) |
-| 📖 **06** | **Leitura e Desenvolvimento Pessoal** | Livros e leitura *(arquivo ainda não está no repositório)* | ⏳ pendente |
+| 📖 **06** | **Leitura e Desenvolvimento Pessoal** | 7 livros, rotina de leitura, tempo de tela, ansiedade e método de decisão | [abrir](Bloco_06_Leitura_e_Desenvolvimento_Pessoal.md) |
 | 🎬 **07** | **YouTube e Criação de Conteúdo** | Posicionamento do canal, produção sustentável e calendário editorial | [abrir](Bloco_07_YouTube.md) |
 | 🔗 **08** | **LinkedIn e Marca Pessoal** | Perfil, estratégia editorial, networking e indicadores | [abrir](Bloco_08_LinkedIn.md) |
 | 📣 **09** | **Bot de Promoções e Afiliados** | Agregador de ofertas no Telegram com links de afiliado | [abrir](Bloco_09_Bot_de_Promocoes_e_Afiliados.md) |
@@ -278,6 +279,7 @@ No fim de cada mês, preencher a revisão padrão que está no final do [Plano M
 ├── ☕ Bloco_03_Java_e_Engenharia_de_Software.md
 ├── 💼 Bloco_04_Carreira_Estagio_e_Embraer.md
 ├── 🇺🇸 Bloco_05_Ingles.md
+├── 📖 Bloco_06_Leitura_e_Desenvolvimento_Pessoal.md
 ├── 🎬 Bloco_07_YouTube.md
 ├── 🔗 Bloco_08_LinkedIn.md
 ├── 📣 Bloco_09_Bot_de_Promocoes_e_Afiliados.md
