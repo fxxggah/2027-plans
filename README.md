@@ -8,7 +8,6 @@
 ![Meta](https://img.shields.io/badge/meta-est%C3%A1gio%20em%20tecnologia-2da44e?style=for-the-badge)
 ![Stack](https://img.shields.io/badge/foco-Java%20%2B%20Python%20%2B%20IA-f0883e?style=for-the-badge)
 ![Formato](https://img.shields.io/badge/formato-Markdown-6e7681?style=for-the-badge)
-![Versão](https://img.shields.io/badge/vers%C3%A3o-dez%2F2026-8957e5?style=for-the-badge)
 
 [🧭 Visão geral](#-visão-geral) •
 [📚 Blocos](#-os-blocos) •
