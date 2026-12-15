@@ -57,6 +57,7 @@ Cada bloco é independente, mas todos conversam com o plano mensal.
 | 💰 **10** | **Revenda, Negócios e Patrimônio** | Operação da revenda, estoque, caixa, indicadores e metas | [abrir](Bloco_10_Revenda_Negocios_e_Patrimonio.md) |
 | ⏰ **11** | **Rotina, Disciplina e Acompanhamento** | Hábitos, organização semanal, dias difíceis e relatórios do Hermes | [abrir](Bloco_11_Rotina_Disciplina_e_Acompanhamento.md) |
 | 🗓️ **12** | **Plano Mensal Integrado** | Calendário mês a mês que junta todos os blocos | [abrir](Plano_Mensal_2027_Integrado.md) |
+| 🧭 **13** | **Guia de Execução 2027** | Roteiro de cada mês, dividido em semanas, com o que aprender, fazer e entregar | [abrir](Guia_de_Execucao_2027.md) |
 
 <details>
 <summary><b>🔍 Ver o que tem dentro de cada bloco técnico</b></summary>
