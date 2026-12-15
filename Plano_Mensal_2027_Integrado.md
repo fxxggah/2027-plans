@@ -1,8 +1,60 @@
-# PLANEJAMENTO ESTRATÉGICO PESSOAL E PROFISSIONAL — 2027
-## ARQUIVO 12 — PLANO MENSAL INTEGRADO
+<div align="center">
 
-**Versão:** 1.0 — dezembro de 2026  
-**Finalidade:** transformar os onze blocos temáticos em uma sequência mensal de execução, mostrando o que priorizar, quais entregas buscar e como as áreas se conectam.
+# 🗓️ PLANEJAMENTO 2027 — PLANO MENSAL INTEGRADO
+
+**Arquivo 12 · Calendário de execução dos Blocos 01 a 11**
+
+![Versão](https://img.shields.io/badge/vers%C3%A3o-1.1-8957e5?style=for-the-badge)
+![Período](https://img.shields.io/badge/per%C3%ADodo-jan%20%E2%86%92%20dez%202027-1f6feb?style=for-the-badge)
+![Escopo](https://img.shields.io/badge/escopo-12%20meses-2da44e?style=for-the-badge)
+![Regra](https://img.shields.io/badge/regra-flex%C3%ADvel-f0883e?style=for-the-badge)
+
+[🧭 Como usar](#1-como-utilizar-este-arquivo) •
+[🎯 Prioridades](#2-hierarquia-de-prioridades-para-2027) •
+[🗺️ Ano em um olhar](#3-visão-geral-do-ano) •
+[📅 Meses](#4-plano-detalhado-mês-a-mês) •
+[🔁 Rotinas](#5-rotinas-que-atravessam-todos-os-meses) •
+[💰 Finanças](#6-marcos-financeiros-e-comerciais-de-referência--bloco-10) •
+[📝 Revisão](#7-revisão-mensal-padrão) •
+[⚖️ Regras](#8-regras-para-resolver-conflitos-entre-os-blocos)
+
+</div>
+
+> **Como ler este calendário:** ele mostra o foco e a sequência de cada mês. Os blocos temáticos continuam sendo a fonte detalhada de cursos, requisitos, links, decisões e critérios de conclusão. Este arquivo não substitui os Blocos 01 a 11.
+
+## ⚡ Painel executivo do ano
+
+| Prioridade | Resultado buscado |
+|---|---|
+| 🥇 **Carreira** | Conseguir e desempenhar bem um estágio em tecnologia |
+| ☕ **Base técnica** | Evoluir em Java e Engenharia de Software |
+| 🐍 **Complemento técnico** | Aplicar Python, automação, dados e IA em projetos reais |
+| 🛠️ **Portfólio** | Evoluir FIN, Katallo, Bot de Promoções e PCP Analytics conforme dependências |
+| 💼 **Estabilidade** | Manter revenda organizada, rentável e com risco controlado |
+| 🌱 **Vida sustentável** | Preservar saúde, sono, faculdade, relacionamento e descanso |
+
+### 🧩 O ano em quatro movimentos
+
+| Período | Direção |
+|---|---|
+| **1º trimestre** | Preparar a base, começar candidaturas, desenvolver Python e construir o bot/PCP Analytics |
+| **2º trimestre** | Agentes, MCP/RAG, SQL, CI/CD, n8n e revisão da carreira |
+| **3º trimestre** | Sistemas distribuídos, Machine Learning e evolução do projeto industrial |
+| **4º trimestre** | AWS, qualidade, Black Friday e consolidação anual |
+
+> ⚠️ **Ponto de consistência financeira a revisar:** o Bloco 10 simula que uma renda líquida combinada próxima de **R$ 3.000/mês** seria necessária para chegar a R$ 30.000 de patrimônio, dadas as premissas usadas. Este calendário também menciona **R$ 2.000/mês** como referência de renda combinada. São referências diferentes: não interpretar R$ 2.000 como suficiente para atingir a meta patrimonial sem atualizar a simulação.
+
+### 🧭 Navegação rápida
+
+- **Visão do mês:** seção 3.
+- **O que executar:** seção 4.
+- **Hábitos que continuam:** seção 5.
+- **Metas comerciais e patrimônio:** seção 6.
+- **Fechamento e replanejamento:** seção 7.
+
+---
+
+
 
 ---
 

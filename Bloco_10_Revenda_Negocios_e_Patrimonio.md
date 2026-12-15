@@ -1,6 +1,66 @@
-# Bloco 10 — Revenda, negócios e patrimônio
+<div align="center">
 
-**Planejamento 2027 | Gabriel Oliveira | Versão 1.0 | Aprovado em 11/12/2026**
+# 💰 BLOCO 10 — Revenda, Negócios e Patrimônio
+
+**Planejamento Estratégico Pessoal e Profissional · 2027**
+
+![Versão](https://img.shields.io/badge/vers%C3%A3o-1.1-8957e5?style=for-the-badge)
+![Área](https://img.shields.io/badge/%C3%A1rea-neg%C3%B3cios%20e%20finan%C3%A7as-1f6feb?style=for-the-badge)
+![Meta](https://img.shields.io/badge/meta-patrim%C3%B4nio%20R%24%2030%20mil-2da44e?style=for-the-badge)
+![Operação](https://img.shields.io/badge/opera%C3%A7%C3%A3o-revenda%20ativa-f0883e?style=for-the-badge)
+
+[⚡ Resumo](#-painel-em-30-segundos) •
+[📊 Diagnóstico](#2-diagnóstico-de-2026) •
+[💰 Patrimônio](#3-patrimônio-inicial) •
+[🛡️ Reserva](#4-reserva-e-orçamento-pessoal) •
+[🎯 Metas](#5-meta-patrimonial) •
+[🛒 Operação](#7-estratégia-de-produtos-e-fontes) •
+[🤖 Gestão](#10-gestão-fin-planilhas-python-e-hermes) •
+[✅ Acompanhamento](#17-critérios-de-acompanhamento)
+
+</div>
+
+> **Papel deste bloco:** organizar a revenda como uma operação rentável e controlada, enquanto a carreira em tecnologia continua sendo a prioridade profissional. Os valores são referências fornecidas em dezembro de 2026; divergências e pendências precisam ser conciliadas antes de decisões financeiras.
+
+## ⚡ Painel em 30 segundos
+
+| Indicador | Referência inicial |
+|---|---:|
+| **Patrimônio de referência** | **R$ 8.590** |
+| **Meta para dezembro de 2027** | **R$ 30.000** |
+| **Diferença até a meta** | **R$ 21.410** |
+| **Reserva pessoal de referência** | **R$ 2.400** |
+| **Caixa comercial estimado** | **R$ 4.600** |
+| **Estoque pelo custo informado** | **R$ 1.590** |
+
+<details>
+<summary><b>🧭 Como interpretar os números</b></summary>
+
+- Patrimônio inicial é saldo disponível + estoque pelo custo informado, antes de eventuais dívidas.
+- A reserva faz parte do saldo bancário; não deve ser somada novamente.
+- O estoque deve ser contabilizado pelo custo ajustado, não pelo preço potencial de venda.
+- O fechamento de dezembro de 2026 e a conciliação dos registros podem alterar a base inicial.
+- A simulação da meta de R$ 30 mil exige aproximadamente R$ 1.784,17 de acumulação média mensal ao longo de 12 meses.
+
+</details>
+
+### 🗺️ Mapa do bloco
+
+| Frente | Decisão central |
+|---|---|
+| **Operação** | Priorizar giro, procedência, custo total e lucro real |
+| **Caixa** | Separar dinheiro pessoal, reserva e capital comercial |
+| **Estoque** | Controlar custo por produto e por kit, além da idade do estoque |
+| **Crescimento** | Expandir categorias e fornecedores somente após validação |
+| **Automação** | FIN + planilhas + Python + Hermes, sem movimentações automáticas de dinheiro |
+
+> ⚠️ **Regra de segurança financeira:** teto de aquisição e oportunidade encontrada não são autorização de compra. Nenhuma compra, pagamento ou compromisso deve ser feito automaticamente.
+
+---
+
+
+
+---
 
 ## 1. Objetivos
 

@@ -1,6 +1,66 @@
-# Bloco 11 — Rotina, Disciplina e Acompanhamento
+<div align="center">
 
-**Planejamento 2027 · Versão 1.0**
+# ⏰ BLOCO 11 — Rotina, Disciplina e Acompanhamento
+
+**Planejamento Estratégico Pessoal e Profissional · 2027**
+
+![Versão](https://img.shields.io/badge/vers%C3%A3o-1.1-8957e5?style=for-the-badge)
+![Modelo](https://img.shields.io/badge/modelo-flex%C3%ADvel-1f6feb?style=for-the-badge)
+![Gestão](https://img.shields.io/badge/gest%C3%A3o-Hermes%20%2B%20Telegram-2da44e?style=for-the-badge)
+![Ritmo](https://img.shields.io/badge/ritmo-sustent%C3%A1vel-f0883e?style=for-the-badge)
+
+[⚡ Visão geral](#-painel-da-rotina) •
+[🎯 Prioridades](#3-hierarquia-de-prioridades) •
+[🌅 Antes do estágio](#4-rotina-base-antes-do-estágio) •
+[💼 Depois do estágio](#6-rotina-depois-de-conseguir-estágio) •
+[🧠 Foco](#10-ambiente-de-estudos-e-concentração) •
+[🤖 Hermes](#13-hermes-como-centro-de-organização) •
+[📊 Indicadores](#18-indicadores-gerais-de-acompanhamento)
+
+</div>
+
+> **Princípio central:** a rotina existe para sustentar a vida e o progresso — não para ocupar cada minuto. Sono, saúde, faculdade, relacionamento, família, igreja, lazer e descanso fazem parte do plano.
+
+## ⚡ Painel da rotina
+
+| Parâmetro | Referência definida |
+|---|---|
+| Acordar | Entre **7h e 8h** |
+| Dormir | Por volta de **00h** |
+| Estudos antes do estágio | **4–6h/dia**, como referência |
+| Academia | **3 vezes por semana** — Push, Pull e Upper |
+| Leitura | Por volta de **23h30** |
+| Organização | Hermes + Telegram |
+| Relatórios | Matinal, semanal e mensal |
+| Finais de semana | Predominantemente livres |
+
+### 🔄 A lógica de execução
+
+```mermaid
+flowchart TD
+    A["Começo do dia"] --> B["Escolher até 3 prioridades"]
+    B --> C["Executar o que cabe na rotina real"]
+    C --> D{"A carga mudou?"}
+    D -->|"Não"| E["Seguir os blocos flexíveis"]
+    D -->|"Sim"| F["Reduzir, adiar ou reorganizar"]
+    E --> G["Revisão semanal e mensal"]
+    F --> G
+    G --> B
+```
+
+### 🧭 Regras rápidas
+
+- **Até três prioridades por dia**; o restante é secundário.
+- Manhã e tarde são os períodos produtivos preferenciais; a noite deve permanecer majoritariamente livre.
+- Após conseguir estágio, redesenhar a rotina a partir da jornada e do deslocamento reais.
+- Em dias difíceis, reduzir o escopo — não criar uma dívida de horas.
+- O Hermes acompanha e recomenda; não declara tarefas concluídas sem evidência nem altera metas sem autorização.
+
+---
+
+
+
+---
 
 ## 1. Objetivo do bloco
 
