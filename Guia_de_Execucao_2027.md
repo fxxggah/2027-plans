@@ -41,6 +41,34 @@
 - **Este Guia de Execução:** como transformar cada mês em semanas, atividades e entregas.
 - **Hermes + Telegram:** acompanhamento, registro e lembretes; não substituem a execução nem confirmam resultados sem evidência.
 
+## 🗺️ Linha do tempo anual — cursos, bootcamps e projetos
+
+Esta é a sequência cronológica para visualizar o ano. Os meses são janelas planejadas, não prazos rígidos. Cursos parciais devem ser feitos somente nos módulos indicados nos blocos; confirme disponibilidade, acesso e ementa quando chegar a etapa.
+
+| Mês | Cursos e formações — na ordem | Projetos e entregas — na ordem |
+|---|---|---|
+| **Janeiro** | [Python 3 — Mundo 3 (Curso em Vídeo)](https://www.cursoemvideo.com/curso/python-3-mundo-3/) → [Bootcamp Accenture: Python para Análise e Automação de Dados (DIO)](https://www.dio.me/bootcamp/accenture-python-analise-automacao-de-dados), módulos selecionados → Minicursos de Automação e Análise de Dados (Hashtag) → [Fundamentos de ETL com Python (DIO)](https://www.dio.me/courses/fundamentos-de-etl-extract-transform-load-com-python). Iniciar [Linux Essentials](https://linuxtips.io/treinamento/linux-essentials) e [Docker Essentials](https://linuxtips.io/treinamento/docker-essentials) (LINUXtips); [Power BI básico (Hashtag)](https://www.hashtagtreinamentos.com/) se ainda necessário. | Análise de dados da revenda; automação pequena com API/arquivos/SQLite; candidaturas desde o início do mês. |
+| **Fevereiro** | Sem novo bootcamp obrigatório. Revisar apenas lacunas de Python e Linux/Docker necessárias ao deploy; [Docker com deploy em VPS (Fernanda Kipper)](https://www.youtube.com/watch?v=DdoncfOdru8) como apoio. | Bot de Promoções: prova de conceito → núcleo/persistência → administração/testes → canal privado/deploy condicionado. Preparar FIN/Katallo para publicação segura. |
+| **Março** | [Bootcamp DXC Technology: IA do Zero ao Primeiro Agente (DIO)](https://www.dio.me/bootcamp/dxc-ia-do-zero-ao-primeiro-agente) (principal; Bradesco só se DXC indisponível); [Spring Security/JWT (Fernanda Kipper)](https://www.youtube.com/watch?v=5w-YCcOjPD0); [Minicurso JUnit e Mockito](https://www.youtube.com/watch?v=RVGQutLSwJI). | PCP Analytics v1; iniciar Mini Agent Harness (8–15h no total entre março/abril); auditoria de segurança e testes críticos do FIN. |
+| **Abril** | Conteúdos pontuais de MCP da [Formação Avançada em Orquestração de Agentes (DIO)](https://www.dio.me/formacao-avancada-em-orquestracao-de-agentes-de-ia); [Aula de Agentes RAG (Hashtag)](https://www.youtube.com/watch?v=XqG3RN6VzDw), confirmar vídeo; [SQL Specialist (DIO)](https://www.dio.me/curso-sql), parcial; [Projeto DIO de CI/CD para API Spring Boot](https://www.dio.me/projects/automatizando-a-entrega-de-api-rest-com-spring-boot). | Concluir Mini Agent Harness; servidor MCP; assistente RAG rastreável; pipeline GitHub Actions; laboratório SQL/modelagem. |
+| **Maio** | [Curso Básico de Automações com n8n (Hashtag)](https://www.youtube.com/watch?v=WjvrjXH0odA), confirmar playlist; [AI Automation com n8n (DIO)](https://www.dio.me/curso-ai-automation-com-n8n), somente lacunas; [Arquitetura Hexagonal com Java/Spring (Fernanda Kipper)](https://www.youtube.com/watch?v=UKSj5VJEzps); [Bootcamp Cognizant de Arquitetura Spring Boot/Cloud (DIO)](https://www.dio.me/bootcamp/coding-the-future-cognizant-arquitetura-com-spring-boot-e-cloud), parcial e condicionado à disponibilidade. | Workflow n8n útil; laboratório Java de SOLID/DDD/Clean/Hexagonal/design patterns; teste comercial controlado se viável. |
+| **Junho** | [Formação Avançada em Orquestração de Agentes (DIO)](https://www.dio.me/formacao-avancada-em-orquestracao-de-agentes-de-ia), somente com pré-requisitos; [Machine Learning Specialist (DIO)](https://www.dio.me/curso-machine-learning), preparação com módulos 1–4; Didática Tech para lacunas; confirmar data/ementa/acesso do Deep Learning SENAI. | Projeto final da formação avançada se elegível; experimentos iniciais de ML; revisão semestral. |
+| **Julho** | [Microservices na Prática com Java Spring (Michelli Brito)](https://www.youtube.com/watch?v=ZnECi2gatMs), aproveitar o projeto Kafka existente; continuar ML Specialist/orquestração; selecionar material MongoDB em português (curso específico ainda não definido no Bloco 03). | Laboratório RabbitMQ para notificações comparado ao Kafka; retries, idempotência e resiliência; introdução a MongoDB. |
+| **Agosto** | Continuar [Machine Learning Specialist (DIO)](https://www.dio.me/curso-machine-learning), módulos 1–4 prioritários; Didática Tech apenas para lacunas; Deep Learning SENAI somente se confirmado. | Escolher uma aplicação do monitor industrial (anomalias ou previsão de atrasos); preparar dados, métrica e baseline. |
+| **Setembro** | Concluir estudo/laboratório MongoDB com material selecionado; continuar ML Specialist e curso SENAI se confirmado. O curso específico MongoDB segue pendente de seleção. | API Java pequena com Spring Data MongoDB (não migrar FIN/Katallo); evoluir monitor industrial com baseline, modelo e avaliação se houver dados. |
+| **Outubro** | [AWS Cloud Practitioner Essentials (AWS Skill Builder)](https://aws.amazon.com/pt/training/course-descriptions/cloud-practitioner-essentials/); [Terraform Essentials (LINUXtips)](https://linuxtips.io/treinamento/terraform-essentials), opcional após AWS. | Laboratórios AWS com controle de custos e remoção de recursos; planejar caixa/estoque para Black Friday. |
+| **Novembro** | Nenhum bootcamp novo obrigatório. Revisar qualidade, manutenção, observabilidade e confiabilidade; continuar AWS apenas se couber na carga e no orçamento. | Operação Black Friday prudente; uma melhoria de testes/qualidade/observabilidade em projeto existente; relatório comercial. |
+| **Dezembro** | Nenhum curso novo obrigatório. Revisar Java, Python, agentes, MCP, RAG, n8n, ML e AWS conforme evidências; Terraform só se houver base e utilidade. | Consolidar FIN, Katallo, Bot, PCP Analytics e laboratórios; atualizar currículo/portfólio; fechar patrimônio e planejar 2028. |
+
+### Legenda e dependências
+- **Principal:** etapa central prevista nos blocos. **Parcial:** somente módulos selecionados. **Opcional/condicionado:** executar se houver acesso, utilidade, tempo e pré-requisitos. **Projeto:** entrega prática, não curso.
+- Sequência de IA: Bootcamp DXC → Mini Agent Harness → engenharia de contexto → MCP/RAG → n8n → orquestração avançada.
+- Sequência Java/infra: Linux/Docker → Spring Security/testes → SQL/CI/CD → arquitetura → mensageria → MongoDB → AWS → Terraform opcional.
+- PCP Analytics é o mesmo monitor industrial nos Blocos 01, 02 e 04; não criar projetos duplicados.
+- O projeto Kafka existente deve ser aproveitado, não refeito. FIN e Katallo são projetos existentes, não projetos para recomeçar.
+- O curso de MongoDB em português, a ementa/data do Deep Learning SENAI e alguns links/aulas estão pendentes de confirmação nos blocos.
+
+---
 ## 🧭 1. Como usar o guia
 
 No início de cada mês:
@@ -137,6 +165,12 @@ O estágio passa a ser a prioridade profissional diária. Redesenhe a semana con
 
 **Resultado esperado:** base de Python revisada e aplicada em uma pequena análise; currículos e canais de candidatura ativos; dados da revenda conciliados o suficiente para gestão.
 
+### 🎓 Sequência de cursos e projetos deste mês
+
+[Python 3 — Mundo 3 (Curso em Vídeo)](https://www.cursoemvideo.com/curso/python-3-mundo-3/) → [Bootcamp Accenture: Python para Análise e Automação de Dados (DIO)](https://www.dio.me/bootcamp/accenture-python-analise-automacao-de-dados), módulos selecionados → Minicursos de Automação e Análise de Dados (Hashtag) → [Fundamentos de ETL com Python (DIO)](https://www.dio.me/courses/fundamentos-de-etl-extract-transform-load-com-python). Iniciar [Linux Essentials](https://linuxtips.io/treinamento/linux-essentials) e [Docker Essentials](https://linuxtips.io/treinamento/docker-essentials) (LINUXtips); [Power BI básico (Hashtag)](https://www.hashtagtreinamentos.com/) se ainda necessário.
+
+**Projetos/entregas:** Análise de dados da revenda; automação pequena com API/arquivos/SQLite; candidaturas desde o início do mês.
+
 ### O que aprender
 
 - **Python — Bloco 01:** tuplas, listas, dicionários, módulos, exceções e particularidades da linguagem.
@@ -202,6 +236,12 @@ O estágio passa a ser a prioridade profissional diária. Redesenhe a semana con
 
 **Resultado esperado:** MVP do Bot de Promoções validado, desde que as fontes, permissões, links e critérios de aceite sejam viáveis. FIN/Katallo só devem ser publicados se estiverem seguros.
 
+### 🎓 Sequência de cursos e projetos deste mês
+
+Sem novo bootcamp obrigatório. Revisar apenas lacunas de Python e Linux/Docker necessárias ao deploy; [Docker com deploy em VPS (Fernanda Kipper)](https://www.youtube.com/watch?v=DdoncfOdru8) como apoio.
+
+**Projetos/entregas:** Bot de Promoções: prova de conceito → núcleo/persistência → administração/testes → canal privado/deploy condicionado. Preparar FIN/Katallo para publicação segura.
+
 ### O que aprender
 
 - Python aplicado a uma aplicação contínua.
@@ -262,6 +302,12 @@ O estágio passa a ser a prioridade profissional diária. Redesenhe a semana con
 
 **Resultado esperado:** primeira demonstração do PCP Analytics com dados públicos ou sintéticos e início do Mini Agent Harness.
 
+### 🎓 Sequência de cursos e projetos deste mês
+
+[Bootcamp DXC Technology: IA do Zero ao Primeiro Agente (DIO)](https://www.dio.me/bootcamp/dxc-ia-do-zero-ao-primeiro-agente) (principal; Bradesco só se DXC indisponível); [Spring Security/JWT (Fernanda Kipper)](https://www.youtube.com/watch?v=5w-YCcOjPD0); [Minicurso JUnit e Mockito](https://www.youtube.com/watch?v=RVGQutLSwJI).
+
+**Projetos/entregas:** PCP Analytics v1; iniciar Mini Agent Harness (8–15h no total entre março/abril); auditoria de segurança e testes críticos do FIN.
+
 ### O que aprender
 
 - **Dados:** Python, Pandas, SQL, ETL e Power BI básico aplicados a indicadores industriais.
@@ -310,6 +356,12 @@ O estágio passa a ser a prioridade profissional diária. Redesenhe a semana con
 <badge color="success">Prioridade do mês: agentes seguros + fundamentos de engenharia</badge>
 
 **Resultado esperado:** Mini Agent Harness concluído em escopo educacional, primeiro servidor MCP simples, laboratório RAG rastreável e avanço em SQL/CI/CD.
+
+### 🎓 Sequência de cursos e projetos deste mês
+
+Conteúdos pontuais de MCP da [Formação Avançada em Orquestração de Agentes (DIO)](https://www.dio.me/formacao-avancada-em-orquestracao-de-agentes-de-ia); [Aula de Agentes RAG (Hashtag)](https://www.youtube.com/watch?v=XqG3RN6VzDw), confirmar vídeo; [SQL Specialist (DIO)](https://www.dio.me/curso-sql), parcial; [Projeto DIO de CI/CD para API Spring Boot](https://www.dio.me/projects/automatizando-a-entrega-de-api-rest-com-spring-boot).
+
+**Projetos/entregas:** Concluir Mini Agent Harness; servidor MCP; assistente RAG rastreável; pipeline GitHub Actions; laboratório SQL/modelagem.
 
 ### O que aprender
 
@@ -361,6 +413,12 @@ O estágio passa a ser a prioridade profissional diária. Redesenhe a semana con
 
 **Resultado esperado:** um workflow n8n funcional e um laboratório pequeno de arquitetura/design patterns, com decisões explicadas.
 
+### 🎓 Sequência de cursos e projetos deste mês
+
+[Curso Básico de Automações com n8n (Hashtag)](https://www.youtube.com/watch?v=WjvrjXH0odA), confirmar playlist; [AI Automation com n8n (DIO)](https://www.dio.me/curso-ai-automation-com-n8n), somente lacunas; [Arquitetura Hexagonal com Java/Spring (Fernanda Kipper)](https://www.youtube.com/watch?v=UKSj5VJEzps); [Bootcamp Cognizant de Arquitetura Spring Boot/Cloud (DIO)](https://www.dio.me/bootcamp/coding-the-future-cognizant-arquitetura-com-spring-boot-e-cloud), parcial e condicionado à disponibilidade.
+
+**Projetos/entregas:** Workflow n8n útil; laboratório Java de SOLID/DDD/Clean/Hexagonal/design patterns; teste comercial controlado se viável.
+
 ### O que aprender
 
 - n8n: workflows, gatilhos, integrações, tratamento de falhas e credenciais.
@@ -407,6 +465,12 @@ O estágio passa a ser a prioridade profissional diária. Redesenhe a semana con
 <badge color="success">Prioridade do mês: consolidar e replanejar</badge>
 
 **Resultado esperado:** avaliação honesta do primeiro semestre, estratégia de carreira atualizada e preparação organizada para agentes avançados e Machine Learning.
+
+### 🎓 Sequência de cursos e projetos deste mês
+
+[Formação Avançada em Orquestração de Agentes (DIO)](https://www.dio.me/formacao-avancada-em-orquestracao-de-agentes-de-ia), somente com pré-requisitos; [Machine Learning Specialist (DIO)](https://www.dio.me/curso-machine-learning), preparação com módulos 1–4; Didática Tech para lacunas; confirmar data/ementa/acesso do Deep Learning SENAI.
+
+**Projetos/entregas:** Projeto final da formação avançada se elegível; experimentos iniciais de ML; revisão semestral.
 
 ### O que aprender
 
@@ -457,6 +521,12 @@ O estágio passa a ser a prioridade profissional diária. Redesenhe a semana con
 
 **Resultado esperado:** laboratório pequeno de mensageria com cenários de falha, retries e idempotência; continuidade gradual de agentes/ML.
 
+### 🎓 Sequência de cursos e projetos deste mês
+
+[Microservices na Prática com Java Spring (Michelli Brito)](https://www.youtube.com/watch?v=ZnECi2gatMs), aproveitar o projeto Kafka existente; continuar ML Specialist/orquestração; selecionar material MongoDB em português (curso específico ainda não definido no Bloco 03).
+
+**Projetos/entregas:** Laboratório RabbitMQ para notificações comparado ao Kafka; retries, idempotência e resiliência; introdução a MongoDB.
+
 ### O que aprender
 
 - RabbitMQ e aprofundamento em Kafka conforme a sequência do Bloco 03.
@@ -501,6 +571,12 @@ O estágio passa a ser a prioridade profissional diária. Redesenhe a semana con
 
 **Resultado esperado:** módulos prioritários de ML estudados e uma aplicação industrial inicial escolhida, com dados e métrica definidos se a base permitir.
 
+### 🎓 Sequência de cursos e projetos deste mês
+
+Continuar [Machine Learning Specialist (DIO)](https://www.dio.me/curso-machine-learning), módulos 1–4 prioritários; Didática Tech apenas para lacunas; Deep Learning SENAI somente se confirmado.
+
+**Projetos/entregas:** Escolher uma aplicação do monitor industrial (anomalias ou previsão de atrasos); preparar dados, métrica e baseline.
+
 ### O que aprender
 
 - Aprendizado supervisionado e não supervisionado.
@@ -544,6 +620,12 @@ O estágio passa a ser a prioridade profissional diária. Redesenhe a semana con
 <badge color="success">Prioridade do mês: NoSQL + experimento de ML</badge>
 
 **Resultado esperado:** laboratório MongoDB concluído e primeira avaliação de modelo comparada a um baseline, caso os dados permitam.
+
+### 🎓 Sequência de cursos e projetos deste mês
+
+Concluir estudo/laboratório MongoDB com material selecionado; continuar ML Specialist e curso SENAI se confirmado. O curso específico MongoDB segue pendente de seleção.
+
+**Projetos/entregas:** API Java pequena com Spring Data MongoDB (não migrar FIN/Katallo); evoluir monitor industrial com baseline, modelo e avaliação se houver dados.
 
 ### O que aprender
 
@@ -594,6 +676,12 @@ O estágio passa a ser a prioridade profissional diária. Redesenhe a semana con
 
 **Resultado esperado:** primeiros laboratórios AWS com custos controlados e plano de caixa/estoque para novembro.
 
+### 🎓 Sequência de cursos e projetos deste mês
+
+[AWS Cloud Practitioner Essentials (AWS Skill Builder)](https://aws.amazon.com/pt/training/course-descriptions/cloud-practitioner-essentials/); [Terraform Essentials (LINUXtips)](https://linuxtips.io/treinamento/terraform-essentials), opcional após AWS.
+
+**Projetos/entregas:** Laboratórios AWS com controle de custos e remoção de recursos; planejar caixa/estoque para Black Friday.
+
 ### O que aprender
 
 - AWS Cloud Practitioner Essentials, conforme o Bloco 03.
@@ -636,6 +724,12 @@ O estágio passa a ser a prioridade profissional diária. Redesenhe a semana con
 <badge color="success">Prioridade do mês: operação comercial prudente + qualidade</badge>
 
 **Resultado esperado:** operação sazonal registrada com clareza financeira e consolidação de qualidade, manutenção e confiabilidade técnica.
+
+### 🎓 Sequência de cursos e projetos deste mês
+
+Nenhum bootcamp novo obrigatório. Revisar qualidade, manutenção, observabilidade e confiabilidade; continuar AWS apenas se couber na carga e no orçamento.
+
+**Projetos/entregas:** Operação Black Friday prudente; uma melhoria de testes/qualidade/observabilidade em projeto existente; relatório comercial.
 
 ### O que aprender
 
@@ -687,6 +781,12 @@ O estágio passa a ser a prioridade profissional diária. Redesenhe a semana con
 <badge color="success">Prioridade do mês: fechar com evidências</badge>
 
 **Resultado esperado:** balanço honesto dos 11 blocos, patrimônio conciliado e prioridades de 2028 definidas com base no que realmente aconteceu.
+
+### 🎓 Sequência de cursos e projetos deste mês
+
+Nenhum curso novo obrigatório. Revisar Java, Python, agentes, MCP, RAG, n8n, ML e AWS conforme evidências; Terraform só se houver base e utilidade.
+
+**Projetos/entregas:** Consolidar FIN, Katallo, Bot, PCP Analytics e laboratórios; atualizar currículo/portfólio; fechar patrimônio e planejar 2028.
 
 ### O que revisar e aprender
 
