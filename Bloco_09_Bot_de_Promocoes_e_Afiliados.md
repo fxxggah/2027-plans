@@ -4,23 +4,23 @@
 
 **Planejamento Estratégico Pessoal e Profissional · 2027**
 
-![Versão](https://img.shields.io/badge/vers%C3%A3o-1.0-8957e5?style=for-the-badge)
+![Versão](https://img.shields.io/badge/vers%C3%A3o-1.1-8957e5?style=for-the-badge)
 ![Status](https://img.shields.io/badge/escopo-aprovado-2da44e?style=for-the-badge)
 ![Quando](https://img.shields.io/badge/implementa%C3%A7%C3%A3o-fevereiro%2F2027-1f6feb?style=for-the-badge)
-![Arquitetura](https://img.shields.io/badge/arquitetura-preliminar-f0883e?style=for-the-badge)
+![Arquitetura](https://img.shields.io/badge/arquitetura-revisada-2da44e?style=for-the-badge)
 
 [⚡ Resumo](#-resumo-em-30-segundos) •
 [✅ Decisões](#-decisões-aprovadas) •
 [🔄 Fluxo](#-fluxo-operacional) •
 [🔗 Links](#-estratégia-de-links-por-marketplace) •
 [♻️ Duplicidade](#️-duplicidade-e-republicação) •
-[🏗️ Arquitetura](#️-arquitetura-preliminar) •
+[🏗️ Arquitetura](#️-arquitetura-preliminar) • [⚙️ Confiabilidade](#️-desenho-técnico-de-confiabilidade) •
 [🧪 Testes](#-testes-e-critérios-de-aceite) •
 [❓ Pendências](#-pendências)
 
 </div>
 
-> 🟡 **Status:** escopo aprovado para documentação; implementação em **fevereiro de 2027**. **Arquitetura preliminar, condicionada às provas de conceito.**
+> 🟢 **Versão 1.1 — revisão técnica:** escopo e decisões de negócio aprovados; arquitetura técnica detalhada, ainda condicionada às provas de conceito. Implementação prevista para **fevereiro de 2027**.
 
 ---
 
@@ -262,11 +262,211 @@ erDiagram
     marketplace_listings ||--o{ offers : "1 para N"
     marketplace_listings ||--o{ affiliate_links : "1 para N"
     offers ||--o{ publications : "tentativas de publicação"
-    sources ||--o{ offers : origem
+    sources ||--o{ raw_messages : recebe\n    raw_messages ||--o{ offers : origina\n    sources ||--o{ offers : origem
     marketplace_listings ||--o{ pending_links : pendências
 ```
 
 > 💰 **Valores monetários** em **centavos inteiros** ou `Decimal`, **nunca float**. **Identificadores externos** únicos no escopo adequado. Defina a **retenção** conforme as regras das fontes e dos programas.
+
+---
+
+
+---
+
+## ⚙️ Desenho técnico de confiabilidade
+
+Esta seção detalha **como** implementar as decisões já aprovadas. Continua sendo um monólito modular: os componentes podem ser workers/tarefas separados dentro do mesmo processo e da mesma aplicação. A fila no SQLite é suficiente para o volume inicial esperado; não adicionar um broker externo no MVP.
+
+### 1. Coleta desacoplada do processamento
+
+A coleta deve fazer o mínimo necessário: receber a mensagem autorizada, registrar os metadados e o conteúdo bruto permitido, criar um trabalho persistente e confirmar o recebimento. **Parser, resolução de links, validações e deduplicação não devem bloquear o coletor.**
+
+Fluxo recomendado:
+
+1. O adaptador da fonte recebe uma mensagem.
+2. Persiste uma entrada em `raw_messages` e um trabalho em `processing_jobs`, na mesma transação curta.
+3. O coletor confirma o recebimento somente depois do commit.
+4. Um worker busca trabalhos disponíveis, assume um trabalho por tempo limitado (*lease*) e processa fora da transação de leitura.
+5. O worker grava o resultado e conclui ou agenda nova tentativa em uma transação curta.
+6. Falha definitiva vai para estado de revisão/erro; não deve ser repetida indefinidamente.
+
+**Fila SQLite (`processing_jobs`) — campos mínimos sugeridos:**
+
+| Campo | Finalidade |
+|---|---|
+| `id` | Chave primária |
+| `job_type` | Tipo de tarefa: processar mensagem, validar oferta, publicar etc. |
+| `payload_ref` | Referência ao registro de origem; evitar duplicar conteúdo grande |
+| `status` | `PENDING`, `PROCESSING`, `RETRY`, `DONE`, `DEAD` |
+| `attempts` / `max_attempts` | Controle de tentativas |
+| `available_at` | Próximo horário permitido para execução |
+| `locked_until` / `locked_by` | Lease para recuperar trabalho abandonado |
+| `last_error` | Erro sanitizado, sem tokens ou dados sensíveis |
+| `created_at` / `updated_at` | Auditoria temporal |
+
+- Criar índice para busca por `status` e `available_at`.
+- Assumir trabalho por transação curta: selecionar e marcar como `PROCESSING` com lease; não manter transação aberta durante chamadas HTTP ou Telegram.
+- Se o processo morrer, o lease expira e o trabalho pode voltar a ser tentado.
+- Usar backoff exponencial limitado, com jitter quando apropriado, respeitando `Retry-After` e limites das plataformas.
+- Após o limite de tentativas, marcar `DEAD` e alertar; permitir reprocessamento administrativo auditado.
+- Começar com um worker de escrita/publicação por vez. Aumentar concorrência somente após medir gargalos.
+
+### 2. SQLite: concorrência e transações
+
+Configurar e verificar na inicialização:
+
+- `PRAGMA journal_mode=WAL` para permitir leitores concorrentes durante uma escrita.
+- `PRAGMA busy_timeout=5000` (valor inicial ajustável por teste) para aguardar brevemente locks concorrentes.
+- `PRAGMA foreign_keys=ON` em cada conexão.
+- Definir `synchronous` conscientemente; manter a configuração segura padrão ou avaliar `NORMAL` em WAL após compreender o compromisso de durabilidade.
+- Fazer checkpoint/backup de forma compatível com WAL; não copiar somente o arquivo principal enquanto houver operações ativas.
+
+Regras de acesso:
+
+- Uma sessão SQLAlchemy por unidade de trabalho/operação; não compartilhar sessão entre threads ou tarefas.
+- Transações curtas, com commit/rollback explícito.
+- Nunca manter transação aberta durante HTTP, espera, parsing pesado ou chamada à Telegram Bot API.
+- Serializar inicialmente as operações críticas de escrita (fila, dedup e publicação). SQLite continua tendo **um escritor por vez**, mesmo com WAL.
+- Tratar `database is locked` com espera limitada e retry controlado; não esconder contenção com retries infinitos.
+- Usar constraints e índices únicos no banco como última barreira contra duplicidade; não depender apenas de verificações em memória.
+- Monitorar tamanho do banco, WAL, duração de transações e ocorrências de lock.
+
+Se medições demonstrarem que a escrita serializada ou o volume excedem a capacidade do SQLite, reavaliar o banco em uma etapa futura. **Não migrar para MySQL apenas por antecipação.**
+
+### 3. Identidade do anúncio, identidade da oferta e idempotência
+
+Manter conceitos separados:
+
+- **Identidade do anúncio (`listing_identity`):** marketplace + identificador externo estável + variante/atributos que distinguem o item anunciado. Identifica o anúncio ao longo do tempo.
+- **Identidade/versão da oferta (`offer_fingerprint`):** anúncio + preço efetivo confirmado + cupom aplicável + condições materiais (pagamento, quantidade, frete quando relevante). Representa as condições encontradas em determinado momento.
+- **Produto comercial:** entidade opcional para agrupar anúncios diferentes do mesmo produto. Não usar o nome comercial como chave de deduplicação.
+
+O fingerprint deve ser calculado a partir de campos normalizados e confirmados. Campos desconhecidos não podem ser preenchidos com suposições. Alterações de condição que não sejam redução de preço continuam sujeitas às regras pendentes e aos testes já previstos.
+
+**Idempotência em cada fronteira:**
+
+- Entrada: chave única da mensagem, como `source_id + external_message_id`, quando a fonte fornecer identificador estável.
+- Trabalho: chave idempotente por tipo e referência de origem, impedindo criar o mesmo job repetidamente.
+- Oferta: restrição única adequada ao anúncio e à versão/condições normalizadas.
+- Publicação: chave idempotente por oferta/versão e destino, para impedir que reprocessamento gere novo envio.
+- Cadastro de link: associação única ao anúncio e validação explícita de variante/vendedor quando aplicável.
+
+A janela de 12 horas continua sendo medida desde a **última publicação confirmada com sucesso**. Uma redução só dispara nova publicação depois de validada e persistida. Repetições recebidas por fontes diferentes devem convergir para a mesma identidade do anúncio quando os identificadores forem realmente equivalentes.
+
+### 4. Validade e associação dos links de afiliado
+
+Um link não é válido apenas porque foi cadastrado ou abriu uma página. Cada registro deve apontar inequivocamente para o anúncio correto e guardar, no mínimo:
+
+- marketplace e identificador do anúncio;
+- variante, vendedor/loja ou outros atributos necessários para desambiguar;
+- URL original e URL de afiliado;
+- origem do cadastro (portal oficial, API autorizada ou cadastro administrativo);
+- estado: `ACTIVE`, `EXPIRED`, `INVALID`, `REVIEW` ou `DISABLED`;
+- `created_at`, `last_validated_at`, `next_validation_at`;
+- método e resultado da última validação;
+- histórico de validações, motivo de falha e responsável por alteração manual.
+
+**Validação em camadas, sem contornar proteções:**
+
+1. Conferir formato, domínio permitido e associação ao identificador do anúncio.
+2. Quando permitido, verificar redirecionamento/destino final com timeout e limite de redirecionamentos.
+3. Confirmar que o destino corresponde ao anúncio, variante e condições relevantes.
+4. Respeitar regras e meios oficiais de cada programa. Se não houver método permitido de confirmação, marcar como não confirmado e exigir revisão humana.
+5. Invalidar ou suspender o link se houver divergência, erro persistente ou evidência de expiração.
+
+Revalidar antes da publicação conforme a idade do último teste e as regras do programa. Não fazer verificações agressivas nem tratar resposta HTTP isolada como prova de atribuição. Links ML/Shopee continuam cadastrados manualmente enquanto não houver integração oficial validada; Amazon continua condicional à prova de conceito.
+
+### 5. Estados explícitos e publicação incerta
+
+Separar o ciclo de vida da oferta do ciclo de vida do trabalho e da tentativa de publicação. Sugestão inicial:
+
+| Domínio | Estados |
+|---|---|
+| Oferta | `RECEIVED`, `PROCESSING`, `VALIDATED`, `PENDING_LINK`, `READY`, `EXPIRED`, `REJECTED`, `REVIEW` |
+| Trabalho da fila | `PENDING`, `PROCESSING`, `RETRY`, `DONE`, `DEAD` |
+| Publicação | `QUEUED`, `SENDING`, `PUBLISHED`, `UNCERTAIN`, `FAILED`, `CANCELLED` |
+| Link de afiliado | `ACTIVE`, `EXPIRED`, `INVALID`, `REVIEW`, `DISABLED` |
+
+Transições devem ser explícitas e validadas pelo serviço de domínio. Exemplo: `PENDING_LINK → READY` somente após cadastrar e validar o link correto e revalidar a oferta; `READY → QUEUED` somente após passar novamente pelos filtros e pela deduplicação.
+
+**Resultado incerto no envio ao Telegram:** se a requisição for enviada e a conexão cair antes de receber a resposta, não se sabe com segurança se o Telegram publicou. Marcar `UNCERTAIN`; não reenviar automaticamente. Tentar reconciliar por dados disponíveis (por exemplo, identificador retornado quando houver, histórico local e consulta permitida ao destino). Se não for possível confirmar, encaminhar para revisão ou aplicar procedimento conservador definido nos testes. Não prometer *exactly-once* em uma API externa.
+
+A publicação só atualiza `last_successful_publication_at` e reinicia a janela de 12 horas quando houver confirmação de sucesso. Guardar o identificador da mensagem Telegram, chat/destino, versão da oferta, link utilizado, horário e resultado.
+
+### 6. Expiração e revalidação antes do envio
+
+Uma oferta pode ficar obsoleta enquanto aguarda link, fila ou recuperação de falha. Portanto, **validar novamente imediatamente antes de publicar**:
+
+- preço e cupom, se houver fonte permitida para confirmar;
+- disponibilidade e condições relevantes;
+- validade e associação do link de afiliado;
+- autorização/condições da fonte e da imagem;
+- janela de duplicidade e existência de publicação recente;
+- idade máxima dos dados, configurada por marketplace/fonte conforme a confiabilidade disponível.
+
+Se não for possível confirmar uma condição obrigatória, não publicar: marcar `EXPIRED` ou `REVIEW`, registrar o motivo e notificar de forma agrupada. A oferta pendente de link também expira e precisa passar pela mesma validação depois do cadastro. Não atualizar publicações antigas automaticamente sem suporte permitido e sem preservar o histórico.
+
+### 7. Adaptadores independentes
+
+Separar dois tipos de integração, com contratos próprios:
+
+- **Adaptadores de coleta (`SourceAdapter`):** recebem mensagens/dados de uma fonte autorizada e entregam um objeto normalizado de entrada, com origem, identificador externo e proveniência.
+- **Adaptadores de marketplace (`MarketplaceAdapter`):** interpretam/normalizam identificadores e dados de anúncios de um marketplace; podem oferecer validação de destino/preço quando existir método permitido.
+- **Provedores de afiliados (`AffiliateProvider`):** resolvem ou validam links de afiliado. Não confundir com o adaptador que identifica o anúncio.
+
+Cada integração deve poder ser ativada/desativada isoladamente por configuração. Falha ou indisponibilidade de uma fonte/marketplace não deve derrubar os demais. Interfaces comuns não devem obrigar uma integração a implementar uma operação que não oferece: declarar capacidade não suportada e manter fluxo manual quando aprovado. Não criar automação para contornar bloqueios.
+
+### 8. Monitoramento, health checks e alertas
+
+O bot administrativo não é monitor suficiente para detectar a própria queda. Implementar:
+
+- **Liveness:** processo responde e loop principal está ativo.
+- **Readiness:** banco acessível, migrações compatíveis e componentes essenciais inicializados.
+- **Heartbeat externo:** tarefa envia sinal periódico a serviço independente de monitoramento; ausência de sinal gera alerta fora da VPS.
+- **Métricas operacionais:** última coleta por fonte, mensagens recebidas, trabalhos pendentes/mais antigos, jobs em retry/dead, tempo de processamento, ofertas validadas/expiradas, links pendentes/inválidos, publicações confirmadas/incertas/falhas, locks SQLite, erros por integração e tempo desde a última publicação.
+- **Alertas:** processo sem heartbeat, fila parada/crescendo, fonte indisponível, falhas repetidas, publicação incerta, banco sem espaço/backup falho e integração pausada.
+
+Começar com logs estruturados, contadores simples e heartbeat para monitor externo com plano gratuito ou custo dentro do teto. Não instalar stack pesada de observabilidade no MVP. Não criar endpoint HTTP próprio apenas para monitoramento: preferir heartbeat de saída ou mecanismo simples compatível com a VPS. Sanitizar logs e nunca registrar tokens, URLs privadas com credenciais ou dados sensíveis.
+
+### 9. Organização de módulos sugerida
+
+Manter o monólito modular e a estrutura enxuta; nomes podem ser ajustados durante a implementação:
+
+```text
+src/
+├── collectors/       # SourceAdapter e recebimento
+├── marketplace/      # adaptadores de anúncio por marketplace
+├── affiliate/        # AffiliateProvider, links e validações
+├── processing/       # parser, normalização e validação
+├── offers/           # identidade, fingerprint e regras de oferta
+├── deduplication/    # janela de 12h e idempotência
+├── queue/            # jobs persistentes, leases e retries
+├── publishing/       # fila, envio e reconciliação UNCERTAIN
+├── bots/             # publicador e administração
+├── persistence/      # SQLAlchemy, modelos, repositórios e migrações
+├── monitoring/       # health, métricas e heartbeat
+├── reports/
+└── configuration/
+```
+
+A estrutura é lógica, não exige um pacote por arquivo. Evitar abstrações genéricas sem segundo caso de uso real.
+
+### 10. Testes adicionais obrigatórios
+
+Além dos critérios de aceite existentes, incluir:
+
+- Duas mensagens idênticas recebidas simultaneamente geram um único trabalho lógico.
+- Duas fontes com o mesmo anúncio e condições convergem para a mesma oferta.
+- Duas tentativas concorrentes de publicar não geram dois envios confirmados.
+- Worker encerrado durante processamento recupera o trabalho após expirar o lease.
+- Erro temporário de rede agenda retry com backoff; erro permanente vai para `DEAD`/revisão.
+- Banco sob escrita concorrente respeita timeout, não perde registros e não mantém transações abertas durante chamadas externas.
+- Link expirado, inválido ou associado a outra variante bloqueia publicação.
+- Oferta que envelhece na fila é revalidada e expira quando não puder ser confirmada.
+- Falha ambígua após envio gera `UNCERTAIN` e não provoca reenvio cego.
+- Reinício preserva fila, estados, histórico, janela de 12 horas e pendências.
+- Heartbeat ausente gera alerta externo; health check diferencia processo vivo de serviço pronto.
+- Backup com WAL é restaurado em ambiente isolado e os dados são conferidos.
 
 ---
 
@@ -395,6 +595,8 @@ WhatsApp · site · painel web · outros nichos · histórico avançado de preç
 
 ## 🧪 Provas de conceito obrigatórias
 
+A revisão técnica **não altera** as provas de conceito de permissões, links, atribuição, imagens, preços e capacidade da VPS. Elas continuam sendo pré-requisitos para ativar cada integração.
+
 - [ ] Listar fontes específicas e verificar **permissões de acesso e reutilização**
 - [ ] Receber mensagens de teste por integração permitida
 - [ ] Identificar anúncios originais a partir de URLs e **links encurtados**
@@ -436,6 +638,15 @@ gantt
 - [ ] Link cadastrado para o **anúncio errado é rejeitado**
 - [ ] Preço/cupom ausente ou inválido **não é inventado**
 - [ ] Falhas de envio e reinício **preservam fila e histórico**
+- [ ] Mensagens repetidas e recebidas simultaneamente geram **um único trabalho lógico**
+- [ ] Workers interrompidos recuperam jobs após expiração do **lease**
+- [ ] Retentativas usam **backoff limitado** e falhas definitivas vão para revisão/`DEAD`
+- [ ] Escritas concorrentes respeitam `WAL`, `busy_timeout` e transações curtas
+- [ ] Link inválido/expirado ou associado a outra variante **bloqueia a publicação**
+- [ ] Oferta envelhecida na fila é **revalidada antes do envio**
+- [ ] Resultado ambíguo no Telegram vira `UNCERTAIN`, sem reenvio cego
+- [ ] Heartbeat externo detecta processo indisponível e fila parada
+- [ ] Backup SQLite em modo WAL é restaurado e conferido
 - [ ] Limite da plataforma gera **backoff e alerta adequado**
 - [ ] **Usuário não autorizado** não acessa a administração
 - [ ] **Pausa** interrompe as publicações; **retomada revalida** ofertas antigas
@@ -498,7 +709,7 @@ Todas devem ser resolvidas **conforme a necessidade, antes da operação corresp
 
 **Para implementação**
 - Use este documento como **especificação de negócio aprovada e arquitetura preliminar**, **não** como ordem para implementar integrações ainda não validadas
-- Em fevereiro: executar **provas de conceito isoladas**, documentar resultados e limitações, propor a arquitetura definitiva e implementar **em etapas com testes**
+- Em fevereiro: executar **provas de conceito isoladas**, documentar resultados e limitações, propor a arquitetura definitiva e implementar **em etapas com testes**, incluindo fila persistente, idempotência, estados explícitos, revalidação e monitoramento
 - Preservar as regras aprovadas: **sem preço mínimo**, **três marketplaces como objetivo**, **janela de 12 horas**, **links próprios**, **expansão progressiva** e **supervisão administrativa**
 - Não adicionar complexidade desnecessária nem contornar mecanismos de proteção
 
